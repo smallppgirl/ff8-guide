@@ -1,0 +1,289 @@
+[
+  {
+    "id": "get-starter-gfs",
+    "chapter": "fire-cavern",
+    "label": "取得 Quezacotl 和 Shiva（教室电脑）",
+    "legacyKey": "t0-0",
+    "optional": false
+  },
+  {
+    "id": "get-starter-cards",
+    "chapter": "fire-cavern",
+    "label": "向二楼学生领取初始卡",
+    "legacyKey": "t0-1",
+    "optional": false
+  },
+  {
+    "id": "set-starter-learning",
+    "chapter": "fire-cavern",
+    "label": "Quezacotl 学 Card；Shiva 学 I Mag-RF",
+    "legacyKey": "t0-2",
+    "optional": false
+  },
+  {
+    "id": "draw-starter-magic",
+    "chapter": "fire-cavern",
+    "label": "装备 GF、Draw、Magic，抽取 Fire、Cure、Blizzard",
+    "legacyKey": "t0-3",
+    "optional": false
+  },
+  {
+    "id": "defeat-ifrit",
+    "chapter": "fire-cavern",
+    "label": "选择10分钟，使用冰魔法或 Shiva 击败 Ifrit",
+    "legacyKey": "t0-4",
+    "optional": false
+  },
+  {
+    "id": "learn-card",
+    "chapter": "beach",
+    "label": "海滩 Fastitocalon-F 刷 AP，直到学会 Card",
+    "legacyKey": "t1-0",
+    "optional": false
+  },
+  {
+    "id": "card-a-fish",
+    "chapter": "beach",
+    "label": "之后削弱怪物再 Card，避免 EXP",
+    "legacyKey": "t1-1",
+    "optional": false
+  },
+  {
+    "id": "learn-card-mod",
+    "chapter": "beach",
+    "label": "优先学 Card Mod 和 T Mag-RF",
+    "legacyKey": "t1-2",
+    "optional": false
+  },
+  {
+    "id": "refine-water",
+    "chapter": "beach",
+    "label": "Fish Fin 经 I Mag-RF 转 Water，用于 Str",
+    "legacyKey": "t1-3",
+    "optional": false
+  },
+  {
+    "id": "win-minimog",
+    "chapter": "triple-triad",
+    "label": "大厅跑步男孩：MiniMog",
+    "legacyKey": "t2-0",
+    "optional": false
+  },
+  {
+    "id": "win-quistis",
+    "chapter": "triple-triad",
+    "label": "食堂 Trepie：Quistis 卡",
+    "legacyKey": "t2-1",
+    "optional": false
+  },
+  {
+    "id": "build-deck",
+    "chapter": "triple-triad",
+    "label": "使用 Ifrit 等强卡组队",
+    "legacyKey": "t2-2",
+    "optional": false
+  },
+  {
+    "id": "check-trade-rule",
+    "chapter": "triple-triad",
+    "label": "Balamb 火车站卡片女王：尝试 All 规则，先存档",
+    "legacyKey": "t2-3",
+    "optional": false
+  },
+  {
+    "id": "collect-first-cards",
+    "chapter": "first-cards",
+    "label": "收集 Abyss Worm 等卡（见计数器）",
+    "legacyKey": "t2-4",
+    "optional": false
+  },
+  {
+    "id": "junction-tornado",
+    "chapter": "first-cards",
+    "label": "精制 Tornado 并融合 Str 或 Mag",
+    "legacyKey": "t2-5",
+    "optional": false
+  },
+  {
+    "id": "deploy-dollet",
+    "chapter": "dollet",
+    "label": "换制服，前往 Dollet",
+    "legacyKey": "t3-0",
+    "optional": false
+  },
+  {
+    "id": "train-seifer",
+    "chapter": "dollet",
+    "label": "可选：利用临时队友 Seifer 刷 GF AP 与等级",
+    "legacyKey": "t3-1",
+    "optional": true
+  },
+  {
+    "id": "reach-ifrit-level-ten",
+    "chapter": "dollet",
+    "label": "Ifrit 达 Lv10 后可学习 Ammo-RF",
+    "legacyKey": "t3-2",
+    "optional": false
+  },
+  {
+    "id": "transfer-junctions",
+    "chapter": "dollet",
+    "label": "Seifer 离队后检查 GF 和魔法分配",
+    "legacyKey": "t3-3",
+    "optional": false
+  },
+  {
+    "id": "draw-esuna",
+    "chapter": "radio-tower",
+    "label": "Biggs / Wedge 战可抽取 Esuna",
+    "legacyKey": "t3-4",
+    "optional": true
+  },
+  {
+    "id": "draw-siren",
+    "chapter": "radio-tower",
+    "label": "从 Elvoret 抽取 Siren（必做）",
+    "legacyKey": "t3-5",
+    "optional": false
+  },
+  {
+    "id": "escape-spider",
+    "chapter": "escape",
+    "label": "撤退时蜘蛛首次遭遇以逃跑为主；之后可选击败",
+    "legacyKey": "t3-6",
+    "optional": false
+  },
+  {
+    "id": "win-zell",
+    "chapter": "diablos",
+    "label": "返回 Balamb 后可向 Zell 妈妈赢取 Zell 卡",
+    "legacyKey": "t4-0",
+    "optional": true
+  },
+  {
+    "id": "attend-graduation",
+    "chapter": "diablos",
+    "label": "毕业、舞会、训练中心剧情",
+    "legacyKey": "t4-1",
+    "optional": false
+  },
+  {
+    "id": "draw-training-magic",
+    "chapter": "diablos",
+    "label": "Granaldo / Raldo 战抽取 Blind、Protect、Shell",
+    "legacyKey": "t4-2",
+    "optional": false
+  },
+  {
+    "id": "acquire-lamp",
+    "chapter": "diablos",
+    "label": "接受 Timber 任务后向 Cid 领取 Magical Lamp",
+    "legacyKey": "t4-3",
+    "optional": false
+  },
+  {
+    "id": "blind-diablos",
+    "chapter": "diablos",
+    "label": "存档后使用魔法灯，Blind 降低 Diablos 物理威胁",
+    "legacyKey": "t4-4",
+    "optional": false
+  },
+  {
+    "id": "defeat-diablos",
+    "chapter": "diablos",
+    "label": "抽 Demi、击败 Diablos",
+    "legacyKey": "t4-5",
+    "optional": false
+  },
+  {
+    "id": "win-seifer",
+    "chapter": "diablos",
+    "label": "向 Cid 赢取 Seifer 卡（离校前）",
+    "legacyKey": "t4-6",
+    "optional": true
+  },
+  {
+    "id": "collect-elnoyle",
+    "chapter": "second-cards",
+    "label": "食堂刷 Elnoyle 20张，为 Lion Heart 准备",
+    "legacyKey": "t5-0",
+    "optional": false
+  },
+  {
+    "id": "refine-regen",
+    "chapter": "second-cards",
+    "label": "刷 Mesmerize，Siren 的 L Mag-RF 精制 Regen",
+    "legacyKey": "t5-1",
+    "optional": false
+  },
+  {
+    "id": "junction-regen",
+    "chapter": "second-cards",
+    "label": "Regen 融合 HP",
+    "legacyKey": "t5-2",
+    "optional": false
+  },
+  {
+    "id": "learn-enc-none",
+    "chapter": "second-cards",
+    "label": "Diablos 学 Enc-Half、Enc-None",
+    "legacyKey": "t5-3",
+    "optional": false
+  },
+  {
+    "id": "train-gfs",
+    "chapter": "training",
+    "label": "按需刷 AP：海滩鱼或训练中心怪物",
+    "legacyKey": "t5-4",
+    "optional": true
+  },
+  {
+    "id": "depart-timber",
+    "chapter": "summary",
+    "label": "检查融合、GF 和命令后前往 Timber",
+    "legacyKey": "t5-5",
+    "optional": false
+  },
+  {
+    "id": "refine-crystals",
+    "chapter": "lion-heart",
+    "label": "Elnoyle 20张 → Energy Crystal 2个",
+    "legacyKey": "t6-0",
+    "optional": true
+  },
+  {
+    "id": "refine-pulse-ammo",
+    "chapter": "lion-heart",
+    "label": "Ifrit 学 Ammo-RF，精制 Pulse Ammo 至少12个",
+    "legacyKey": "t6-1",
+    "optional": true
+  },
+  {
+    "id": "collect-fangs",
+    "chapter": "lion-heart",
+    "label": "Galbadia Garden 附近低等级 Grendel 掉落 Dragon Fang 4个（不要 Mug）",
+    "legacyKey": "t6-2",
+    "optional": true
+  },
+  {
+    "id": "obtain-minotaur",
+    "chapter": "lion-heart",
+    "label": "无名王之墓取得 Brothers 和 Minotaur 卡",
+    "legacyKey": "t6-3",
+    "optional": true
+  },
+  {
+    "id": "refine-adamantine",
+    "chapter": "lion-heart",
+    "label": "Minotaur 卡精制 Adamantine 1个以上",
+    "legacyKey": "t6-4",
+    "optional": true
+  },
+  {
+    "id": "remodel-lion-heart",
+    "chapter": "lion-heart",
+    "label": "材料齐全且有2000 Gil，在改造店制作 Lion Heart",
+    "legacyKey": "t6-5",
+    "optional": true
+  }
+]
