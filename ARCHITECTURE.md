@@ -1,0 +1,5 @@
+# 技术架构
+React + TypeScript + Vite + Tailwind + shadcn/ui + Lucide React + Zustand + React Router + Markdown/MDX + SVG/Mermaid + Vitest + Playwright + PWA + Vercel。静态无后端。正文与数据分离。
+目录：public/images/{locations,bosses,monsters,gf,cards,npcs,weapons}, public/icons, manifest；src/components/{layout,guide,checklist,cards,diagrams,ui}；src/pages/{Home,Guide,Progress,Database}.tsx；src/content/chapters/*.mdx；src/data/{cards,gf,magic,monsters,weapons}.json；src/stores/{progressStore,themeStore}.ts；src/hooks,styles,App.tsx；tests/{unit,e2e}；package.json,vercel.json。
+数据模型：Chapter(id,title,sections,taskIds,assets,previous,next); Task(id,chapterId,text,optional,legacyKey); Card(id,legacyIndex,targetFast,targetFull,recipe,source); GF(id,skills[id,AP,prerequisites,legacyKey]); Magic(id,junctionValues,recipe); Weapon(id,materials,cost); Progress(schemaVersion,tasks,cards,skills,materials,mode,lastChapter,theme).
+旧存储 ff8guide-v1: {tasks: {'t0-0':true,'g0-0':true},cards:{'0':number},mode:'fast'|'full'}；ff8-theme 独立键 auto/light/dark。按 legacy/index.html 顺序映射，迁移幂等且保留备份；导入校验。静态路由回退，构建 dist。预览测试通过才发布，保持原域名，不改其他项目。
