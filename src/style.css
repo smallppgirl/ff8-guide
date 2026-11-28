@@ -177,3 +177,30 @@ dialog p { margin-block: 9px; }
   .catalog-card .counter { display: grid; grid-template-columns: 1fr 1fr; }
   .catalog-card .counter output { grid-row: 1; grid-column: 1 / -1; }
 }
+
+/* Reading and tracking use the same chapter flow. */
+.chapter-intro { max-width: 54ch; margin: 0 0 18px; color: var(--muted); font-size: 1.04rem; }
+.chapter-progress { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 9px 14px; margin-bottom: 22px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); font-size: .88rem; }
+.chapter-progress strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+.prose > h2 { margin-top: 2rem; }
+.prose > h2:first-child { margin-top: 0; }
+.prose code { color: var(--accent); background: var(--wash); border-radius: 4px; padding: 2px 4px; font-size: .9em; overflow-wrap: anywhere; }
+.step-checks { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding-inline: 12px; }
+.route-diagram { padding: 14px; border-radius: 12px; background: var(--wash); }
+.route-diagram figcaption { display: flex; align-items: center; gap: 7px; margin: 0 0 10px; color: var(--accent); font-weight: 700; }
+.route-diagram ol { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
+.route-diagram li { flex: 1 1 130px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); padding: 8px 10px; margin: 0; line-height: 1.45; font-size: .875rem; display: flex; align-items: center; gap: 7px; }
+.route-diagram li > span { display: grid; place-items: center; flex: 0 0 22px; height: 22px; border-radius: 50%; background: var(--wash); color: var(--accent); font-size: .75rem; font-weight: 700; }
+.source-image { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 10px; align-items: center; padding: 12px 14px; border-left: 3px solid var(--accent); border-radius: 0 9px 9px 0; background: var(--surface); }
+.source-image-icon { display: grid; place-items: center; width: 36px; height: 36px; background: var(--wash); color: var(--accent); border-radius: 7px; }
+.source-image figcaption { display: grid; gap: 2px; margin: 0; }
+.source-image strong { color: var(--ink); font-size: .92rem; }
+.source-image a { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: .84rem; font-weight: 650; }
+.walkthrough-tip { padding: 12px 14px; background: var(--notice); border-radius: 9px; }
+.walkthrough-tip > strong { display: block; margin-bottom: 3px; }
+@media (min-width: 650px) {
+  .source-image { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .source-image a { grid-column: 3; white-space: nowrap; }
+}
+
+.table-scroll th, .table-scroll td { overflow-wrap: normal; }

@@ -1,21 +1,46 @@
-旧稿严格低等级法：Ifrit 20 AP + Buel 两只2 AP + 海滩鱼三组18 AP =40 AP；可让 Squall 战斗不能、Quistis 击杀，普通玩家无需刻意压等级。
+export const intro = '炎洞给了你第一段 AP。到 Balamb 海滩把 Card 学出来，后续就能在刷 GF 技能时控制经验值。'
+export const inlineTasks = true
 
-Card 学习后：遇鱼→普通攻击削 HP→低血量尝试 Card→失败重试，不再攻击→获得卡和 AP，无 EXP。旧稿建议削170–200 HP，视怪物等级实际血量调整。
+<RouteDiagram title="认路顺序" stops={['离开炎洞', '沿海岸找到沙滩', '等 Fastitocalon-F 出现']} />
 
-Fish Fin 1→I Mag-RF→Water 20，5 个得100 Water。
+## 1. 凑够 40 AP，学会 Card
 
-| GF | 旧稿建议学习顺序（AP/初始能力需核对） |
-|---|---|
-| Quezacotl | Card 40、T Mag-RF 30、HP-J 50、Card Mod 80 |
-| Shiva | I Mag-RF 30、Str-J 50、Vit-J 50、Vit+20% 60、Spr+20% 60、Elem-Def-J 100 |
-| Ifrit | F Mag-RF 30、HP-J 50、Str+20% 60、Str+40% 120、Ammo-RF 30（Lv10） |
+打开 GF 菜单，确认 **Quezacotl** 的学习项目是 **Card**。天幻网的低等级路线是 **Ifrit 20 AP + 两只 Buel 各 1 AP + 六只 Fastitocalon-F 各 3 AP = 40 AP**。海滩一次遇到两条鱼时，就是 6 AP。若你在炎洞没打 Buel，直接留在海滩刷到技能完成即可。
 
-先解锁 Card，随后 Card Mod/T Mag-RF；原文可在考试学习 Card Mod，提前海滩学完也是可选路线，不必一次学全。
+原路线用 Quistis 召唤 Quezacotl 击杀来控制 Squall 的等级。第一次玩可以正常打，重点是认得目标敌人，并在每场结束后看一眼 GF 菜单。
 
-### 第一次到海滩
+<SourceImage
+  title="认怪 · Fastitocalon-F"
+  description="查看海滩的战斗画面，认准从砂地钻出的鱼。图源：Jegged。"
+  href="https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00037-Balamb-Beach-Fastitocalon-F.webp"
+/>
 
-先在 GF 菜单确认 Quezacotl 的学习项目仍是 Card，再沿学校外的海岸进入沙滩。把遇敌后的第一回合留给血量判断：如果用高伤害的力量融合，改用较弱的角色削血，避免把可变卡的目标直接击倒。两只鱼一起出现时逐只处理，必要时留一个角色负责治疗。
+<StepChecks ids="learn-card" />
 
-### 解锁之后怎么办
+## 2. 削弱鱼，再用 Card
 
-Card 学成后切换到 Card Mod，想马上使用 Tornado 就也要准备 T Mag-RF。每场结束检查能力进度。如果切换不及时，多打几场也无法弥补投给其他技能的 AP。水魔法精制只需要 I Mag-RF，可先准备一组 Water 给主攻角色过渡。
+在 `Junction → Ability` 给装备 Quezacotl 的角色配上 **Card**。遇到两条鱼时逐只处理：先用伤害可控的攻击削血，低血量时选 **Card**。如果失败，保持目标存活，多试几次。成功变卡的敌人会给 AP；处理一场战斗中剩余的敌人时，也要继续变卡，才能避免从击杀获得 EXP。
+
+<RouteDiagram title="一场战斗的操作顺序" stops={['选一条鱼', '普通攻击削弱 HP', '使用 Card，失败可重试', '处理第二条鱼']} />
+
+<Tip title="不用记固定伤害">老攻略给出的 170–200 是针对当时路线的估计。实际 HP 随遇敌等级变化；换上高力量融合后，先换低伤害角色削血。</Tip>
+
+<StepChecks ids="card-a-fish" />
+
+## 3. 切换 GF 学习项目
+
+| GF | 推荐先学 | 后续考虑 |
+| --- | --- | --- |
+| Quezacotl | Card（40 AP）→ Card Mod（80 AP） | 想精制 Tornado 时接 T Mag-RF（30 AP），再按队伍需要学 HP-J（50 AP） |
+| Shiva | I Mag-RF（30 AP） | Str-J、Vit-J 各 50 AP；之后按需要学 Vit+20%、Spr+20% 或 Elem-Def-J |
+| Ifrit | F Mag-RF（30 AP） | 物理路线可学 Str+20% 与 Str+40%；准备 Lion Heart 时要到 Lv 10 并学 Ammo-RF |
+
+想先玩卡片就把 Card Mod 排在前面，或按天幻网的顺序，把剩余 AP 留到 Dollet 考试阶段。每当技能完成，记得在 GF 菜单手动设定下一项。
+
+<StepChecks ids="learn-card-mod" />
+
+## 4. 把 Fish Fin 换成 Water
+
+在能力菜单打开 **I Mag-RF**，每个 **Fish Fin → 20 Water**。凑到 5 个就能做出第一套 100 Water，给主攻角色融 **Str**，或者给专门 Draw 的角色融 **Mag**。鱼鳍看实际持有量，变卡前先留意自己的精制需求。
+
+<StepChecks ids="refine-water" />

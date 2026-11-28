@@ -1,7 +1,34 @@
-战前存档。示例：Squall Ifrit+Tornado Str+Blizzaga HP+Thundaga Elem-Atk、Str+20%；Selphie Quezacotl+Tornado Mag+Blizzaga HP；Zell Shiva+Tornado Str+Water Vit+Cure Spr，按开放槽调整。
+export const intro = '这场战斗分两段。Biggs 和 Wedge 可以顺手补 Esuna，Elvoret 身上的 Siren 是这一章最重要的收获。'
+export const inlineTasks = true
 
-Biggs/Wedge：可抽 Esuna（目标100）。Elvoret：必须 Draw GF Siren，Double 100 可选。独立醒目提醒及勾选，没 Draw 前不要击杀。
+## 1. 塔前存档，安排谁负责 Draw
 
-### 电波塔战的顺序
+在存档点检查 GF、魔法和指令。魔力较高的角色负责 **Draw**，另一人主攻，第三人视情况治疗。在屏幕上要找的是 **Draw** 指令，不是魔法列表。
 
-在塔前的存档点确认每个人至少有一个可用的攻击或支援命令。选择一名魔力较高的角色专门负责抽取。Biggs 与 Wedge 阶段可以抽 Esuna，但要留意治疗和战斗节奏。Elvoret 出现后先查看 Draw 列表，确认 Siren 已成功取得，再安排输出。战后在 GF 菜单确认 Siren 在队伍中，然后按撤离路线返回海滩。
+| 角色 | GF 示例 | 手上有这些魔法时 |
+| --- | --- | --- |
+| Squall | Ifrit | Str 用 Tornado，HP 用 Blizzaga；雷魔法留给稍后的蜘蛛 |
+| Selphie | Quezacotl | Mag 用 Tornado，给她 Draw |
+| Zell | Shiva | 有开放的槽就试 Water → Vit、Cure → Spr |
+
+按已经解锁的融合槽调整。没有刷齐高级魔法也能打，先保证队伍能治疗、能抽取。
+
+## 2. Biggs 和 Wedge：有余力再抽 Esuna
+
+Biggs 身上的 **Esuna** 可以解除异常状态。想存一些就趁这个阶段 Draw，随时补血。快速路线抽到够用即可，不必凑满 100。
+
+<StepChecks ids="draw-esuna" />
+
+## 3. Elvoret：先抽 Siren，再收尾
+
+<SourceImage
+  title="认怪 · Elvoret 登场"
+  description="查看塔顶战斗截图，确认抽取目标。图源：Jegged。"
+  href="https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00104-Dollet-Communication-Tower-Elvoret.webp"
+/>
+
+<Tip title="先 Draw Siren，再击败 Elvoret。">选中 Elvoret 后，在 Draw 列表找到 **Siren** 并确认获得。需要时先治疗全队，再继续抽 Double 或输出。</Tip>
+
+<RouteDiagram title="战斗目标" stops={['Elvoret 登场', 'Draw → Elvoret → Siren', '确认获得，再击败 Boss', '开始撤退前检查 GF 菜单']} />
+
+<StepChecks ids="draw-siren" />

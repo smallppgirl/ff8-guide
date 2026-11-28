@@ -28,3 +28,12 @@
 | 配方、AP、融合 | 原攻略与候选独立来源均无法访问。目录数据用于预览，尚需独立逐项核实。 |
 
 原攻略入口见 [天幻网](https://www.ffsky.com/article/bc0_a3532.aspx)。
+
+## 2026-11-28 图文路线复查
+
+已读取[原聊天《整理FF8开局攻略》](https://chatgpt.com/share/6b0af247-90e0-83ec-8544-37bbccca1593)中的实战指南。学校与炎洞、海滩、电波塔和狮子心采用该回答的阅读顺序：场景定位、实际操作、用途说明、就地记录进度。其余章节保留正文，清理了无素材的图片占位。
+
+- 教室电脑和海滩鱼的图来自 [Jegged · Balamb Garden](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html)，另核对了 [Ifrit](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html)、[Elvoret](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html#Elvoret)、[Lionheart](https://jegged.com/Games/Final-Fantasy-VIII/Weapons/Gunblades-Squall.html#Lionheart) 的图源。网页在相关步骤旁链接原站。Jegged 标注版权保留，且 [Square Enix 西方素材使用政策](https://square-enix-games.com/en_US/documents/materialusagepolicy)明确排除 FFVIII 所属系列。站内未转载或嵌入这些图。
+- 对照[天幻网](https://www.ffsky.com/article/bc0_a3532.aspx)、[Buel](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Buel.html)与 [Fastitocalon-F](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html)，将 40 AP 路线拆成 Ifrit 20 + Buel 2×1 + 海滩鱼 6×3。Shiva 的 Vit-J 为 50 AP，已修正资料库的初始技能误标。[Shiva 技能表](https://jegged.com/Games/Final-Fantasy-VIII/Guardian-Forces/Shiva.html)
+- 对照 [Lionheart 路线](https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html)及 [Grendel 掉落表](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html)，核对材料数量、精制批次、改造不要求持有杂志，以及龙牙需战后掉落。
+- 其他章节的游戏数据和可在站内展示的图片仍需核验。

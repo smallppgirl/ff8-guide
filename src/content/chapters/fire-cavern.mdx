@@ -1,10 +1,45 @@
-- 教室电脑取得 Quezacotl、Shiva。
-- 二楼走廊学生领取7 张初始卡。
-- Quezacotl 给 Quistis，Shiva 给 Squall；GF 菜单 Learn 选择 Card(40 AP)、I Mag-RF(30 AP)。
-- Junction 配置 Draw、Magic、GF。
-- 学校外从 Bite Bug 抽 Fire 约100 及 Scan；Glacial Eye 抽 Cure 约150、Blizzard 约100；抽完逃跑。
-- Quistis Mag 融合 Fire（提高 Draw 效率），Squall Spr 融合 Cure（检查对应 GF 能力是否已开放）。
-- 进炎洞选10 分钟，避开小怪，Squall 召 Shiva、Quistis 用 Blizzard，必要时抽 Cure 治疗。
-- 击败 Ifrit（旧稿 HP1068、20 AP、Ifrit 卡及 GF），给 Squall。考试倒计时评价技巧可选，初次顺利完成优先。
+export const intro = '先把两只初始 GF 装好，再去炎洞拿 Ifrit。这里设置的学习项目，会决定你走到海滩时还差多少 AP。'
+export const inlineTasks = true
 
-完成：3 GF、Ifrit 卡、Card 约20/40 AP。
+<RouteDiagram title="本章路线" stops={['Balamb Garden 教室', '二楼走廊 → 校门', '校外草地', 'Fire Cavern 炎之洞窟']} />
+
+## 1. 在教室拿两只 GF
+
+下课后回到 Squall 的座位，打开桌面电脑，进入 **Tutorial**，领取 **Quezacotl** 和 **Shiva**。出教室后，找二楼靠近电梯的学生交谈，领取七张初始卡。之后在校门口和 Quistis 汇合。
+
+<SourceImage
+  title="认路 · 教室的学习电脑"
+  description="查看 Squall 座位上的屏幕位置。图源：Jegged。"
+  href="https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00016-Balamb-Garden-Classroom-Study-Panel.webp"
+/>
+
+| 角色 | 装备 GF | 先学什么 | 用途 |
+| --- | --- | --- | --- |
+| Quistis | Quezacotl | Card · 40 AP | 把怪物变成卡片，开启 Card Mod 的学习路线 |
+| Squall | Shiva | I Mag-RF · 30 AP | 把 Fish Fin 精制为 Water |
+
+在 `GF → Learn` 里选中学习项目。回到 `Junction`，给两人配置 **Draw、Magic、GF**，确保进战斗后能抽魔法和召唤。
+
+<StepChecks ids="get-starter-gfs get-starter-cards set-starter-learning" />
+
+## 2. 在校外抽一点魔法
+
+在草地遇 **Bite Bug** 就抽 **Fire**，顺手留一点 **Scan**。遇到 **Glacial Eye** 则抽 **Cure** 和 **Blizzard**。极限路线可以让两人合计准备约 100 Fire、150 Cure 和 100 Blizzard，快速路线先拿够打炎洞的治疗和冰魔法即可。想维持低等级，可以抽完就逃跑。
+
+检查角色已开放的融合槽。Quistis 可把 Fire 融进 **Mag**，提高抽取效率；Squall 可把 Cure 融进 **Spr**，但要给自己留够战斗中使用的 Cure。
+
+<StepChecks ids="draw-starter-magic" />
+
+## 3. 进入炎洞，击败 Ifrit
+
+带着 Quistis 抵达 **Fire Cavern** 门口再选择时间。熟悉路线时可选 10 分钟，第一次玩也可以选更宽裕的时限。向洞内推进时尽量避开小怪。对战中让 Squall 召唤 **Shiva**，Quistis 用 **Blizzard**；需要恢复时可以用 Cure。
+
+<SourceImage
+  title="认怪 · 炎洞尽头的 Ifrit"
+  description="查看战斗画面，确认进入的是炎洞首领战。图源：Jegged。"
+  href="https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00051-Fire-Cavern-Ifrit.webp"
+/>
+
+胜利后拿到 **Ifrit GF、Ifrit 卡和 20 AP**。把 Ifrit 装给 Squall，先安排 **F Mag-RF**。如果 Quezacotl 一开始就在学 Card，这时技能已经走了一半。
+
+<StepChecks ids="defeat-ifrit" />

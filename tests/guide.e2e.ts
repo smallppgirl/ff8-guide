@@ -102,6 +102,30 @@ test('exports, validates imports, confirms reset and reads saves offline', async
   await expect(page.getByRole('checkbox').first()).toBeChecked()
 })
 
+test('integrates each chapter task once beside its walkthrough step', async ({ page }) => {
+  const chapters = [
+    { id: 'fire-cavern', count: 5, sources: 2 },
+    { id: 'beach', count: 4, sources: 1 },
+    { id: 'radio-tower', count: 2, sources: 1 },
+    { id: 'lion-heart', count: 6, sources: 1 },
+  ]
+
+  for (const { id, count, sources } of chapters) {
+    await page.goto(`/guide/${id}`)
+    const article = page.getByRole('article')
+    const tracker = article.getByRole('progressbar', { name: '本章任务完成进度' })
+    const tasks = article.getByRole('checkbox')
+    await expect(tasks).toHaveCount(count)
+    await expect(article.getByRole('link', { name: '看原站截图' })).toHaveCount(sources)
+    await expect(tracker).toHaveAttribute('max', String(count))
+    await tasks.first().check()
+    await expect(tracker).toHaveJSProperty('value', 1)
+    await page.reload()
+    await expect(tasks.first()).toBeChecked()
+    await expect(tracker).toHaveJSProperty('value', 1)
+  }
+})
+
 const viewports = [[320, 568], [375, 812], [390, 844], [430, 932], [768, 1024], [1024, 768], [1440, 900]]
 for (const [width, height] of viewports) {
   for (const colorScheme of ['light', 'dark'] as const) {

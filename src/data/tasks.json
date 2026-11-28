@@ -30,7 +30,7 @@
   {
     "id": "defeat-ifrit",
     "chapter": "fire-cavern",
-    "label": "选择10分钟，使用冰魔法或 Shiva 击败 Ifrit",
+    "label": "使用冰魔法或 Shiva 击败 Ifrit",
     "legacyKey": "t0-4",
     "optional": false
   },

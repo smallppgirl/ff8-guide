@@ -1,5 +1,19 @@
 # FFVIII Guide V2 QA
 
+## 图文改版复测
+
+2026-11-28，生产构建通过，Vitest 3 项通过，Playwright 36 项通过（Chromium 18、WebKit 18）。两种浏览器均跑完七种屏幕尺寸和浅深两种主题。新用例验证 17 个就地勾选在各自章节各出现一次、进度条即时更新、刷新后保留。仍未做实体 iOS 或 Vercel Preview 验收。
+
+首轮截图显示提示卡的粗体正文被单独换行，个别窄屏表格拆断英文词。调整后重建并复跑双浏览器套件，检查了更新的图文版截图。
+
+- 学校与炎洞：[浅色](screenshots/walkthrough/light-fire-cavern.png) · [深色](screenshots/walkthrough/dark-fire-cavern.png)
+- 海滩：[浅色](screenshots/walkthrough/light-beach.png) · [深色](screenshots/walkthrough/dark-beach.png) · WebKit [浅色](screenshots/walkthrough/webkit-light-beach.png) / [深色](screenshots/walkthrough/webkit-dark-beach.png)
+- 电波塔：[浅色](screenshots/walkthrough/light-radio-tower.png) · [深色](screenshots/walkthrough/dark-radio-tower.png)
+- 狮子心：[浅色](screenshots/walkthrough/light-lion-heart.png) · [深色](screenshots/walkthrough/dark-lion-heart.png)
+
+## Initial V2 baseline
+
+
 Environment checked on 2026-11-28 with Node.js 24 and system Chromium 156.0.8078.79.
 
 | Check | Result |

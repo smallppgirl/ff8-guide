@@ -18,7 +18,7 @@ type GF = { id: string; name: string; element: string; source: string; skills: r
 
 export const gfs: GF[] = [
   { id: 'quezacotl', name: 'Quezacotl', element: '雷', source: '教室电脑 · Squall 或 Quistis', skills: [['Card', 40], ['Card Mod', 80, 'Card'], ['T Mag-RF', 30], ['HP-J', 50], ['Vit-J', 50], ['Mag+20%', 60]] },
-  { id: 'shiva', name: 'Shiva', element: '冰', source: '教室电脑 · 炎洞推荐给 Squall', skills: [['I Mag-RF', 30], ['Str-J', 50], ['Vit-J', 0], ['Vit+20%', 60], ['Spr+20%', 60], ['Elem-Def-J', 100]] },
+  { id: 'shiva', name: 'Shiva', element: '冰', source: '教室电脑 · 炎洞推荐给 Squall', skills: [['I Mag-RF', 30], ['Str-J', 50], ['Vit-J', 50], ['Vit+20%', 60], ['Spr+20%', 60], ['Elem-Def-J', 100]] },
   { id: 'ifrit', name: 'Ifrit', element: '火', source: '炎洞 · 交给物理主攻角色', skills: [['F Mag-RF', 30], ['HP-J', 50], ['Str+20%', 60], ['Str+40%', 120, 'Str+20%'], ['Ammo-RF', 30, 'Ifrit Lv10']] },
   { id: 'siren', name: 'Siren', element: '状态', source: 'Dollet 电波塔 · 从 Elvoret 抽取', skills: [['L Mag-RF', 30], ['Tool-RF', 30], ['ST Med-RF', 30], ['Mag+20%', 60], ['Move-Find', 40], ['ST-Def-Jx2', 130, 'ST-Def-J']] },
   { id: 'diablos', name: 'Diablos', element: '重力', source: 'Magical Lamp · 探索路线', skills: [['Time Mag-RF', 30], ['ST Mag-RF', 30], ['Enc-Half', 30], ['Enc-None', 100, 'Enc-Half'], ['Mug', 200], ['HP-J', 0]] },
