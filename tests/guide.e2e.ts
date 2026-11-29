@@ -262,8 +262,13 @@ test('displays original image references, zooms cards and preserves text if an i
 
   await page.goto('/guide/lion-heart')
   const material = page.getByRole('region', { name: '狮子心材料清单' })
-  const thumbnail = material.getByRole('link', { name: /Adamantine · 同类道具图标/ })
-  await expect(thumbnail.locator('img')).toHaveAttribute('src', /Item-GF\.webp$/)
+  const thumbnail = material.getByRole('button', { name: '放大道具截图 Adamantine' })
+  await thumbnail.focus()
+  await page.keyboard.press('Enter')
+  await expect(dialog.getByRole('img', { name: /1 张可精制成 10 个 Adamantine/ })).toBeVisible()
+  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', /^https:\/\/lparchive\.org\//)
+  await page.keyboard.press('Escape')
+  await expect(thumbnail).toBeFocused()
   const ammoMenu = page.getByRole('button', { name: '放大 Ammo-RF · 弹药精制' })
   await ammoMenu.scrollIntoViewIfNeeded()
   await expect.poll(() => ammoMenu.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0)
@@ -311,7 +316,7 @@ test('shows illustrated reference rows and preserves original thumbnail ratios o
     { path: '/guide/diablos', selector: 'table .thumbnail img', count: 1 },
     { path: '/guide/first-cards', selector: '.stock-row .thumbnail[data-kind="card"] img', count: 7 },
     { path: '/guide/first-cards', selector: '.prose > .quantity-panel .recipe-line .thumbnail[data-kind="card"] img', count: 3 },
-    { path: '/database/weapons', selector: '.stock-row .thumbnail img', count: 3 },
+    { path: '/database/weapons', selector: '.stock-row .thumbnail[data-kind="item-scene"] img', count: 3 },
     { path: '/database/cards', selector: '.catalog-card .image-button img', count: 20 },
   ]
   for (const { path, selector, count } of cases) {
