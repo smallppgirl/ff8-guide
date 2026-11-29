@@ -11,7 +11,11 @@ export const inlineTasks = true
 
 <GameImage title="食堂 Trepie 对局位置" />
 
-打开主菜单的 **Ability**，先选 **Card Mod**，按批次确认 Elnoyle 数量。拿到水晶后退出该列表，在 **Ability → Ammo-RF** 选 **Energy Crystal**，看到产物为 **Pulse Ammo** 后再确认。页面里的记录键用来同步游戏中已经做完的批次。
+打开主菜单的 **Ability → Card Mod**，选 **Elnoyle**。实机图上方的提示会写出「10 张精制成 1 个 Energy Crystal」。
+
+<GameImage title="Card Mod · 10 张 Elnoyle 换 1 个 Energy Crystal" />
+
+拿到水晶后退出该列表，在 **Ability → Ammo-RF** 选 **Energy Crystal**，看到产物为 **Pulse Ammo** 后再确认。页面里的记录键用来同步游戏中已经做完的批次。
 
 <RefinementFlow id="elnoyle" target={12} />
 
@@ -36,6 +40,8 @@ export const inlineTasks = true
   <GameImage title="Brothers 战斗" />
 </div>
 
+<GameImage title="Card Mod · 1 张 Minotaur 换 10 个 Adamantine" />
+
 <RefinementFlow id="minotaur" target={1} />
 
 <StepChecks ids="obtain-minotaur refine-adamantine" />
@@ -44,9 +50,9 @@ export const inlineTasks = true
 
 材料和 2,000 Gil 都齐了，就到武器改造店选择 **Lionheart**。武器杂志可以查看配方，改造时看你实际携带的材料。完成后在 Squall 的装备状态确认武器名称。
 
-<GameImage title="Balamb 改造菜单示例" />
+<GameImage title="Balamb 武器店 · Lion Heart 改造菜单" />
 
-看左侧材料的现有／所需数量和右侧武器名单。截图中的条目是早期另一项改造，狮子心请按本章材料表准备。
+左侧每种材料下面先显示需求，再显示持有量。例如 **Pulse Ammo** 下的 **12、20** 表示需要 12 发，身上有 20 发。右侧选中 **Lion Heart** 后，确认价格为 **2,000 Gil**。
 
 <SourceImage
   title="对照 · Lionheart 武器图和材料表"

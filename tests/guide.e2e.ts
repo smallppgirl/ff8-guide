@@ -203,6 +203,14 @@ test('displays original image references, zooms cards and preserves text if an i
   await expect(dialog.getByRole('link', { name: '查看原站资料' })).toBeVisible()
   await dialog.getByRole('button', { name: '关闭' }).click()
 
+  const water = page.getByRole('button', { name: '放大 I Mag-RF · 3 个 Fish Fin 精制 60 Water' })
+  await water.scrollIntoViewIfNeeded()
+  await water.locator('img').evaluate(img => img.decode())
+  await water.click()
+  await expect(dialog.getByRole('img', { name: /本批产出 60 Water/ })).toBeVisible()
+  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', /^https:\/\/lparchive\.org\//)
+  await dialog.getByRole('button', { name: '关闭' }).click()
+
   await page.goto('/database/cards')
   const card = page.getByRole('button', { name: '放大 Abyss Worm 卡片' })
   await card.click()
@@ -222,6 +230,12 @@ test('displays original image references, zooms cards and preserves text if an i
   const material = page.getByRole('region', { name: '狮子心材料清单' })
   const thumbnail = material.getByRole('link', { name: /Adamantine · 同类道具图标/ })
   await expect(thumbnail.locator('img')).toHaveAttribute('src', /Item-GF\.webp$/)
+  const remodel = page.getByRole('button', { name: '放大 Balamb 武器店 · Lion Heart 改造菜单' })
+  await remodel.scrollIntoViewIfNeeded()
+  await remodel.locator('img').evaluate(img => img.decode())
+  await remodel.click()
+  await expect(dialog.getByRole('img', { name: /售价 2000 Gil/ })).toBeVisible()
+  await dialog.getByRole('button', { name: '关闭' }).click()
 
   await page.goto('/guide/first-cards')
   const guard = page.getByRole('button', { name: '放大 Garden 门卫 · 挑战卡片' })
@@ -264,7 +278,14 @@ for (const [width, height] of viewports) {
           expect(layout.checkWidth, route).toBe(22)
           expect(layout.center, route).toBeLessThan(2)
           expect(layout.broken, route).toBe(0)
-          await page.screenshot({ path: info.outputPath(`${name}.png`), animations: 'disabled', fullPage: width === 390 })
+          const fullPage = width === 390
+          await page.screenshot({
+            path: info.outputPath(`${name}.png`),
+            animations: 'disabled',
+            fullPage,
+            // Anchor the mobile navigation to the page edge in long screenshots.
+            style: fullPage ? 'body { position: relative } .sidebar { position: absolute }' : undefined,
+          })
         }
       })
     })

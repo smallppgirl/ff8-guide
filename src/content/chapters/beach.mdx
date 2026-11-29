@@ -17,6 +17,8 @@ export const inlineTasks = true
   href="https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00037-Balamb-Beach-Fastitocalon-F.webp"
 />
 
+<GameImage title="海滩结算 · 两条鱼共 6 AP" />
+
 <SkillPlan gfId="quezacotl" skill="Card" />
 
 <StepChecks ids="learn-card" />
@@ -29,6 +31,8 @@ export const inlineTasks = true
 
 <Tip title="不用记固定伤害">老攻略给出的 170–200 是针对当时路线的估计。实际 HP 随遇敌等级变化；换上高力量融合后，先换低伤害角色削血。</Tip>
 
+<GameImage title="Card 成功 · 得到 Fastitocalon-F 卡片" />
+
 <StepChecks ids="card-a-fish" />
 
 ## 3. 切换 GF 学习项目
@@ -39,7 +43,9 @@ export const inlineTasks = true
 | Shiva | I Mag-RF（30 AP） | Str-J、Vit-J 各 50 AP；之后按需要学 Vit+20%、Spr+20% 或 Elem-Def-J |
 | Ifrit | F Mag-RF（30 AP） | 物理路线可学 Str+20% 与 Str+40%；准备 Lion Heart 时要到 Lv 10 并学 Ammo-RF |
 
-想先玩卡片就把 Card Mod 排在前面，或按天幻网的顺序，把剩余 AP 留到 Dollet 考试阶段。每当技能完成，记得在 GF 菜单手动设定下一项。
+想先玩卡片就把 Card Mod 排在前面，或按天幻网的顺序，把剩余 AP 留到 Dollet 考试阶段。每当技能完成，记得在 GF 菜单手动设定下一项。截图中作者把 Quezacotl 改名为 QuesoCola，右侧的 **0 / 80** 就是 Card Mod 的当前和所需 AP。
+
+<GameImage title="GF 学习菜单 · 选择 Card Mod" />
 
 <SkillPlan gfId="quezacotl" skill="Card Mod" />
 
@@ -48,6 +54,10 @@ export const inlineTasks = true
 ## 4. 把 Fish Fin 换成 Water
 
 在能力菜单打开 **I Mag-RF**，每个 **Fish Fin → 20 Water**。凑到 5 个就能做出第一套 100 Water，给主攻角色融 **Str**，或者给专门 Draw 的角色融 **Mag**。鱼鳍看实际持有量，变卡前先留意自己的精制需求。
+
+实机画面中的 **Number to refine** 是本次投入的数量。选 3 个鱼鳍时，最下面的 **Water** 栏会显示本批产出 60。背包里有 5 个时，确认栏就能一次显示 100。
+
+<GameImage title="I Mag-RF · 3 个 Fish Fin 精制 60 Water" />
 
 <RefinementFlow id="fish-fin" target={100} />
 
