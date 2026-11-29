@@ -44,3 +44,7 @@
 - 对照 [道具精制表](https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html) 核对 Fish Fin、Windmill、North Wind、Dynamo Stone、Mesmerize Blade 等中间产物。Red Fang 的来源修正为 1 张 Hexadragon；Wizard Stone 产出写明具体魔法，Thundaga 路线每个 5 发。
 - 对照 [狮子心](https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html) 核对 Elnoyle → Energy Crystal → Pulse Ammo 的 10:1 和 1:10。对照 [Grendel 掉落表](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html) 补充 Lv 1–19 龙牙与 Dragon Fin 二选一，清单按实得龙牙计数。
 - 现阶段站内图包括新绘的海滩定位示意和 Lucide 符号。Lucide 符号用于道具和卡片的缩略位置，代表分类与含义，不计入实机素材覆盖率。已有图源、尚待素材和核对方式见[素材覆盖表](WALKTHROUGH-ASSETS.md)。
+
+## 私用 Preview 实图
+
+根据用户确认的私用场景，将实际卡面、场景、GF、武器和游戏道具菜单图改为浏览器直接从 Jegged 加载。参见最新的[实图覆盖](WALKTHROUGH-ASSETS.md)。上述较早章节保留此前版本的核验历史。GitHub 资产目录没有新增第三方图片文件。

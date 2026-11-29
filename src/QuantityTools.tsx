@@ -1,27 +1,18 @@
 import { useState } from 'react'
-import { ArrowDown, Coins, Bone, Droplets, Feather, Fish, Flame, Gem, Layers2, Package, Snowflake, Sparkles, Sword, Tornado, Zap } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import { cards, collectionCards, collectionGoals, gfs, materials, positiveCount } from './data/catalog'
 import { apRemaining, encounters, encountersNeeded, material, onHand, recipePlan, recipes, recordBatch, type EncounterId, type StockItem } from './data/quantities'
 import { useProgress } from './store'
 import { Meter, illustrationFor } from './ui'
 
-const itemIcons = {
-  'fish-fin': Fish, water: Droplets, 'energy-crystal': Gem, 'pulse-ammo': Zap,
-  adamantine: Gem, 'dragon-fang': Bone, gil: Coins, windmill: Tornado, tornado: Tornado,
-  'north-wind': Snowflake, blizzaga: Snowflake, 'dynamo-stone': Zap, thundaga: Zap,
-  'red-fang': Flame, firaga: Flame, 'wizard-stone': Sparkles, 'cockatrice-pinion': Feather,
-  'chefs-knife': Sword, 'mesmerize-blade': Sword, 'steel-pipe': Package, 'inferno-fang': Flame,
-  regen: Sparkles, break: Gem, death: Sparkles, fire: Flame, cure: Sparkles, blizzard: Snowflake,
-  esuna: Sparkles, double: Layers2, 'magical-lamp': Flame, protect: Gem, shell: Gem, blind: Sparkles, demi: Sparkles,
-}
-
 export function StockIcon({ item }: { item: StockItem }) {
   const image = illustrationFor(item.kind === 'cards' ? `${item.name} 卡片` : item.name)
   const [failed, setFailed] = useState(false)
-  const Icon = item.kind === 'cards' ? Layers2 : itemIcons[item.key as keyof typeof itemIcons] ?? Package
-  return <span className={`stock-icon stock-${item.kind}`} aria-hidden="true">
-    {image && !failed ? <img src={image.path} alt="" loading="lazy" onError={() => setFailed(true)} /> : <Icon size={19} />}
-  </span>
+  if (!image || failed) return <span className="stock-icon stock-image-missing" aria-hidden="true">—</span>
+  return <a className={`stock-icon stock-${item.kind}`} href={image.source} target="_blank" rel="noreferrer"
+    aria-label={`${item.name} · ${image.kind === 'item' ? '同类道具图标' : '实图'}来源 ${image.credit}`}>
+    <img src={image.path} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
+  </a>
 }
 
 export function QuantityInput({ label, value, max = Number.MAX_SAFE_INTEGER, change }: {

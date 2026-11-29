@@ -1,5 +1,21 @@
 import { test, expect, type Page } from '@playwright/test'
 import chapters from '../src/data/chapters.json' with { type: 'json' }
+import { createHash } from 'node:crypto'
+import { join } from 'node:path'
+
+const imageRoute = 'https://jegged.com/img/Games/Final-Fantasy-VIII/**'
+const imageCache = process.env.FF8_TEST_IMAGE_CACHE
+const imageFixture = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="20"><rect width="32" height="20" fill="#385d68"/></svg>'
+
+test.beforeEach(async ({ page }) => {
+  await page.route(imageRoute, route => {
+    if (imageCache) {
+      const key = createHash('sha256').update(route.request().url()).digest('hex')
+      return route.fulfill({ path: join(imageCache, `${key}.webp`), contentType: 'image/webp' })
+    }
+    return route.fulfill({ contentType: 'image/svg+xml', body: imageFixture })
+  })
+})
 
 async function theme(page: Page, value: 'light' | 'dark' | 'system') {
   await page.getByRole('button', { name: '设置', exact: true }).click()
@@ -105,19 +121,19 @@ test('exports, validates imports, confirms reset and reads saves offline', async
 
 test('integrates each chapter task once beside its walkthrough step', async ({ page }) => {
   const chapters = [
-    { id: 'fire-cavern', count: 5, sources: 2 },
-    { id: 'beach', count: 4, sources: 1 },
-    { id: 'radio-tower', count: 2, sources: 1 },
-    { id: 'lion-heart', count: 6, sources: 1 },
+    { id: 'fire-cavern', count: 5, image: '认路 · 教室的学习电脑' },
+    { id: 'beach', count: 4, image: '认怪 · Fastitocalon-F' },
+    { id: 'radio-tower', count: 2, image: '认怪 · Elvoret 登场' },
+    { id: 'lion-heart', count: 6, image: '对照 · Lionheart 武器图和材料表' },
   ]
 
-  for (const { id, count, sources } of chapters) {
+  for (const { id, count, image } of chapters) {
     await page.goto(`/guide/${id}`)
     const article = page.getByRole('article')
     const tracker = article.getByRole('progressbar', { name: '本章任务完成进度' })
     const tasks = article.getByRole('checkbox')
     await expect(tasks).toHaveCount(count)
-    await expect(article.getByRole('link', { name: '看原站截图' })).toHaveCount(sources)
+    await expect(article.getByRole('button', { name: `放大 ${image}` })).toBeAttached()
     await expect(tracker).toHaveAttribute('max', String(count))
     await tasks.first().check()
     await expect(tracker).toHaveJSProperty('value', 1)
@@ -168,6 +184,38 @@ test('shares AP, cards, intermediates and weapon stock across the walkthrough an
   await expect(page.getByLabel('Elnoyle 当前持有')).toHaveText('0 / 20')
 })
 
+test('displays original image references, zooms cards and preserves text if an image fails', async ({ page }) => {
+  await page.goto('/guide/beach')
+  const beach = page.getByRole('button', { name: '放大 Balamb 海滩实机定位' })
+  await expect(beach.locator('img')).toHaveJSProperty('complete', true)
+  await expect(beach.locator('img')).toHaveAttribute('src', /^https:\/\/jegged\.com\/img\//)
+  await beach.click()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.locator('img')).toBeVisible()
+  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toBeVisible()
+  await dialog.getByRole('button', { name: '关闭' }).click()
+
+  await page.goto('/database/cards')
+  const card = page.getByRole('button', { name: '放大 Abyss Worm 卡片' })
+  await card.click()
+  await expect(dialog.getByRole('img', { name: /实际 Triple Triad 卡面/ })).toBeVisible()
+  await dialog.getByRole('button', { name: '关闭' }).click()
+
+  await page.goto('/guide/fire-cavern')
+  await page.getByRole('button', { name: '放大 认路 · 教室的学习电脑' }).locator('img').evaluate(img => {
+    img.loading = 'eager'
+    img.src = 'data:image/webp;base64,AAAA'
+  })
+  await expect(page.getByText('在线图片暂不可用')).toBeVisible()
+  await expect(page.getByRole('heading', { name: /进入炎洞，击败 Ifrit/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: '认路 · 教室的学习电脑 · 图片来源 Jegged' })).toBeVisible()
+
+  await page.goto('/guide/lion-heart')
+  const material = page.getByRole('region', { name: '狮子心材料清单' })
+  const thumbnail = material.getByRole('link', { name: /Adamantine · 同类道具图标/ })
+  await expect(thumbnail.locator('img')).toHaveAttribute('src', /Item-GF\.webp$/)
+})
+
 const viewports = [[320, 568], [375, 812], [390, 844], [430, 932], [768, 1024], [1024, 768], [1440, 900]]
 for (const [width, height] of viewports) {
   for (const colorScheme of ['light', 'dark'] as const) {
@@ -180,7 +228,11 @@ for (const [width, height] of viewports) {
           await page.goto(route)
           await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
           await expect(page.locator('html')).toHaveAttribute('data-theme', colorScheme)
-          await page.evaluate(() => document.fonts.ready.then(() => undefined))
+          await page.evaluate(async () => {
+            await document.fonts.ready
+            for (const img of document.images) img.loading = 'eager'
+            await Promise.all([...document.images].map(img => img.decode().catch(() => {})))
+          })
           const layout = await page.evaluate(() => {
             const row = document.querySelector('.task-item')
             const check = row?.querySelector('input')?.getBoundingClientRect()

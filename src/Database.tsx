@@ -4,7 +4,7 @@ import { Link, NavLink, Navigate, useParams } from 'react-router-dom'
 import { attributes, collectionCards, cardYield, gfs, magic, positiveCount, type Attribute } from './data/catalog'
 import { Check, Figure, Meter, Modal } from './ui'
 import { useProgress } from './store'
-import { MaterialChecklist, RefinementFlow, SkillPlan, StockIcon } from './QuantityTools'
+import { MaterialChecklist, RefinementFlow, SkillPlan } from './QuantityTools'
 
 const categories = [['cards', '卡片'], ['gf', 'GF'], ['magic', '融合'], ['monsters', '怪物'], ['weapons', '武器'], ['versions', '版本']]
 
@@ -24,7 +24,6 @@ export function CardCatalog() {
         if (positiveCount(next)) save({ cards: { ...progress.cards, [card.id]: next } })
       }
       return <section className="panel catalog-card" key={card.id}>
-        <div className="catalog-icon"><StockIcon item={{ kind: 'cards', key: card.id, name: card.name }} /></div>
         <Figure title={`${card.name} 卡片`} hideMissing />
         <button className="text-button card-title" onClick={() => setSelected(card)}>{card.name}</button>
         {'group' in card && <p>可精制 <strong>{cardYield(count, card)}</strong> {card.result}</p>}
@@ -36,7 +35,6 @@ export function CardCatalog() {
     })}</div>
     {selected && <Modal title={selected.name} close={() => setSelected(undefined)}>
       <Figure title={`${selected.name} 卡片`} /><p><strong>获取地点</strong> · {selected.source}</p>
-      <p><a target="_blank" rel="noreferrer" href={`https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#${encodeURIComponent(selected.name.replaceAll(' ', '-'))}`}>在原站查看卡面</a></p>
       <RefinementFlow id={selected.id} compact />
     </Modal>}
   </>
@@ -102,6 +100,7 @@ function MagicCalculator() {
 }
 
 const enemies = [
+  ['Buel', '炎之洞窟 · 每只 1 AP。'],
   ['Bite Bug', 'Balamb Garden 外 · 抽取 Fire；可尝试 Card。'],
   ['Glacial Eye', 'Balamb Garden 外 · 抽取 Blizzard 和 Cure。'],
   ['Ifrit', '炎洞 · 冰属性攻击与 Shiva。'],
@@ -114,7 +113,7 @@ const enemies = [
   ['Grendel', 'Galbadia Garden 附近 · 低等级掉落 Dragon Fang。'],
 ]
 function Monsters() {
-  return <div className="stack">{enemies.map(([name, notes]) => <section className="panel" key={name}><h2>{name}</h2><p>{notes}</p></section>)}</div>
+  return <div className="stack">{enemies.map(([name, notes]) => <section className="panel" key={name}><h2>{name}</h2><Figure title={name} hideMissing /><p>{notes}</p></section>)}</div>
 }
 
 export function Database() {

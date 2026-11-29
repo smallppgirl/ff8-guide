@@ -243,3 +243,18 @@ dialog p { margin-block: 9px; }
 .recipe-line > span, .recipe-line > strong { display: inline-flex; align-items: center; gap: .35rem; }
 .recipe-line .stock-icon { width: 1.55rem; height: 1.55rem; flex-basis: 1.55rem; background: var(--surface); }
 .recipe-line .stock-icon svg { width: 15px; height: 15px; transform: none; }
+
+.game-figure { min-width: 0; }
+.game-figure .image-button { display: grid; place-items: center; width: 100%; max-height: none; overflow: hidden; background: var(--wash); border: 1px solid var(--line); }
+.game-figure .image-button img { display: block; width: 100%; height: auto; }
+.game-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem .8rem; }
+.game-figure figcaption a { flex: 0 0 auto; }
+.game-figure-card .image-button, .game-figure-gf .image-button, .game-figure-monster .image-button, .game-figure-weapon .image-button { padding: .4rem; }
+.game-figure-card .image-button img { width: auto; height: clamp(120px, 28vw, 210px); max-width: 100%; object-fit: contain; }
+.game-figure-gf .image-button img, .game-figure-monster .image-button img, .game-figure-weapon .image-button img { width: auto; height: auto; max-height: 340px; object-fit: contain; }
+.full-game-image { margin-inline: auto; height: auto; max-height: 65dvh; object-fit: contain; }
+.stock-icon { text-decoration: none; overflow: hidden; }
+.stock-cards img { width: auto; max-width: 100%; height: 100%; object-fit: contain; }
+.stock-image-missing { color: var(--muted); }
+.catalog-card .game-figure-card figcaption { justify-content: flex-end; }
+.catalog-card .game-figure-card figcaption > span { display: none; }

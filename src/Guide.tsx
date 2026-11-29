@@ -15,7 +15,7 @@ const content = import.meta.glob<{
   intro?: string
 }>('./content/chapters/*.mdx', { eager: true })
 const components: MDXProps['components'] = {
-  BeachMap, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink,
+  BeachMap, GameImage: Figure, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink,
   CardTargets, CollectionChecklist, MaterialChecklist, RefinementFlow, SkillPlan, TrainingPlan,
   table: ({ children }: { children?: ReactNode }) => <div className="table-scroll" tabIndex={0} role="region" aria-label="攻略参考表"><table>{children}</table></div>,
 }
