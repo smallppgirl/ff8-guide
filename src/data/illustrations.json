@@ -1384,5 +1384,101 @@
     "width": 640,
     "height": 480,
     "mediaType": "image/jpeg"
+  },
+  "海滩结算 · 本场获得 3 个 Fish Fin": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/31-FFVIII_0772.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "海滩战斗结算的 Item received 列出 Fish Fin，数量为 3",
+    "chapters": [
+      "beach"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Ifrit 学习菜单 · Ammo-RF 需要 30 AP": {
+    "path": "https://img.gamewith.jp/img/c3bb0ba1ddfda059711827473be4a9b1.jpg",
+    "source": "https://gamewith.jp/ff8/article/show/251746",
+    "credit": "GameWith",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 日语界面",
+    "alt": "日语 Ifrit GF 学习菜单选中弾薬精製，也就是 Ammo-RF，进度 0 / 30 AP",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 710,
+    "height": 497,
+    "mediaType": "image/jpeg"
+  },
+  "Grendel · 贴着树林左侧山壁找怪": {
+    "path": "https://img.gamewith.jp/img/774aae190ed9df6639a8c0532226f31e.jpg",
+    "source": "https://gamewith.jp/ff8/article/show/251746",
+    "credit": "GameWith",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII · 日语界面",
+    "alt": "Grendel 出现区域的游戏世界地图，原图用红线标出树林左侧紧贴山壁的一带",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 710,
+    "height": 497,
+    "mediaType": "image/jpeg"
+  },
+  "Grendel 结算 · Dragon Fang 掉落": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2023/28-FFVIII_5056.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2023/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "实机结算界面显示本场 Grendel 战斗获得 2 个 Dragon Fang",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Ammo-RF · 弹药精制": {
+    "path": "https://bimp.hdslb.com/videoshotpvhdboss/37026398373_vrimcb-0032.jpg",
+    "source": "https://www.bilibili.com/video/BV12MXMBeEf5/?t=18620",
+    "credit": "灰流晴 · 哔哩哔哩",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "menu",
+    "version": "FFVIII · 中文界面",
+    "alt": "中文实录中的能力菜单，顶部写着弹药精制，下面列出精制材料",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 4800,
+    "height": 2700,
+    "mediaType": "image/jpeg",
+    "crop": {
+      "x": 2472,
+      "y": 14,
+      "width": 332,
+      "height": 249
+    }
+  },
+  "Garden 宿舍走廊 · Blitz 牌手": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/26-FFVIII_0765.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Squall 在 Garden 宿舍走廊挑战两位学生，游戏提示是否和她们打牌",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   }
 }

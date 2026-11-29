@@ -13,6 +13,7 @@ type Illustration = {
   chapters: string[]
   width?: number
   height?: number
+  crop?: { x: number; y: number; width: number; height: number }
 }
 const imageCatalog: Record<string, Illustration> = illustrations
 export const illustrationFor = (title: string) => imageCatalog[title]
@@ -26,20 +27,32 @@ export function Modal({ title, children, close }: { title: string; children: Rea
   </dialog>
 }
 
+function GamePicture({ image, eager, expanded, onError }: {
+  image: Illustration; eager?: boolean; expanded?: boolean; onError?: () => void
+}) {
+  const { path, alt, crop, width, height } = image
+  const region = crop && width && height ? {
+    width: `${width / crop.width * 100}%`,
+    transform: `translate(${-crop.x / width * 100}%, ${-crop.y / height * 100}%)`,
+  } : undefined
+  const picture = <img className={expanded && !region ? 'full-game-image' : undefined}
+    src={path} alt={alt} width={width} height={height} style={region} referrerPolicy="no-referrer"
+    loading={eager || expanded ? 'eager' : 'lazy'} decoding="async" onError={onError} />
+  if (!crop || !region) return picture
+  return <span className="game-image-frame" style={{ aspectRatio: crop.width / crop.height }}>{picture}</span>
+}
+
 export function Figure({ title, eager = false, hideMissing = false }: { title: string; eager?: boolean; hideMissing?: boolean }) {
   const image = illustrationFor(title)
-  const src = image?.path
   const [failed, setFailed] = useState(false)
   const [open, setOpen] = useState(false)
   if (!image && hideMissing) return null
-  const alt = image?.alt ?? title
   return <figure className={`game-figure ${image ? `game-figure-${image.kind}` : ''}`}>
-    {src && !failed ? <button className="image-button" type="button" aria-label={`放大 ${title}`} onClick={() => setOpen(true)}>
-      <img src={src} alt={alt} width={image?.width} height={image?.height} referrerPolicy="no-referrer"
-        loading={eager ? 'eager' : 'lazy'} decoding="async" onError={() => setFailed(true)} />
+    {image && !failed ? <button className="image-button" type="button" aria-label={`放大 ${title}`} onClick={() => setOpen(true)}>
+      <GamePicture image={image} eager={eager} onError={() => setFailed(true)} />
     </button> : <div className="image-fallback"><ImageOff size={19} aria-hidden="true" /><span>{title}</span><small>{image ? '在线图片暂不可用' : '暂无原图'}</small></div>}
-    {open && src && image && <Modal title={title} close={() => setOpen(false)}>
-      <img className="full-game-image" src={src} alt={alt} referrerPolicy="no-referrer" />
+    {open && image && <Modal title={title} close={() => setOpen(false)}>
+      <GamePicture image={image} expanded />
       <p className="muted">{image.license} · {image.version}</p>
       <a href={image.source} target="_blank" rel="noreferrer">查看原站资料</a>
     </Modal>}

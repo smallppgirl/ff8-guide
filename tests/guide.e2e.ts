@@ -192,6 +192,42 @@ test('shares AP, cards, intermediates and weapon stock across the walkthrough an
   await expect(page.getByLabel('Elnoyle 当前持有')).toHaveText('0 / 20')
 })
 
+test.describe('mobile touch', () => {
+  test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })
+
+  test('keeps battle AP and refined ammunition after reload', async ({ page }) => {
+    await page.goto('/guide/lion-heart')
+    const skill = page.getByRole('region', { name: 'Ifrit Ammo-RF AP 计划' })
+    const ap = skill.getByRole('spinbutton', { name: 'Ifrit Ammo-RF 当前 AP' })
+    await ap.fill('24')
+    await expect(skill.getByText('再打 1 场')).toBeVisible()
+    await skill.getByRole('button', { name: '记录 Fastitocalon-F ×2 +6 AP' }).tap()
+    await skill.getByRole('button', { name: '确认游戏内已学会' }).tap()
+    await expect(skill.getByRole('status')).toHaveText('已学会')
+
+    const ammo = page.getByRole('region', { name: 'Pulse Ammo 精制流程' })
+    const crystals = ammo.getByRole('spinbutton', { name: 'Energy Crystal 持有数量' })
+    await crystals.fill('2')
+    const batch = ammo.getByRole('button', { name: '记录已精制 Pulse Ammo 一批' })
+    await batch.tap()
+    await batch.tap()
+    await page.reload()
+    await expect(ap).toHaveValue('30')
+    await expect(skill.getByRole('status')).toHaveText('已学会')
+    await expect(crystals).toHaveValue('0')
+    await expect(ammo.getByRole('spinbutton', { name: 'Pulse Ammo 持有数量' })).toHaveValue('20')
+
+    await page.getByRole('button', { name: '放大 Ammo-RF · 弹药精制' }).tap()
+    const dialog = page.getByRole('dialog')
+    const close = dialog.getByRole('button', { name: '关闭' })
+    const titleBox = await dialog.getByRole('heading').boundingBox()
+    const closeBox = await close.boundingBox()
+    expect(Math.abs(closeBox!.y - titleBox!.y)).toBeLessThan(2)
+    await close.tap()
+    await expect(dialog).toBeHidden()
+  })
+})
+
 test('displays original image references, zooms cards and preserves text if an image fails', async ({ page }) => {
   await page.goto('/guide/beach')
   const beach = page.getByRole('button', { name: '放大 Balamb 海滩实机定位' })
@@ -230,6 +266,14 @@ test('displays original image references, zooms cards and preserves text if an i
   const material = page.getByRole('region', { name: '狮子心材料清单' })
   const thumbnail = material.getByRole('link', { name: /Adamantine · 同类道具图标/ })
   await expect(thumbnail.locator('img')).toHaveAttribute('src', /Item-GF\.webp$/)
+  const ammoMenu = page.getByRole('button', { name: '放大 Ammo-RF · 弹药精制' })
+  await ammoMenu.scrollIntoViewIfNeeded()
+  await expect.poll(() => ammoMenu.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0)
+  await ammoMenu.click()
+  await expect(dialog.getByRole('img', { name: /顶部写着弹药精制/ })).toBeVisible()
+  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', /bilibili\.com\/video\/BV12MXMBeEf5\/\?t=18620$/)
+  await dialog.getByRole('button', { name: '关闭' }).click()
+
   const remodel = page.getByRole('button', { name: '放大 Balamb 武器店 · Lion Heart 改造菜单' })
   await remodel.scrollIntoViewIfNeeded()
   await expect.poll(() => remodel.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0)

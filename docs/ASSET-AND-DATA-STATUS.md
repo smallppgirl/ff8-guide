@@ -52,3 +52,5 @@
 补图阶段逐张核实了 Steam 社区攻略的 Garden 门卫挑战、Balamb 车站、Galbadia Garden 世界地图、武器改造菜单。位置和菜单用途标在章内，资料来源见[实图覆盖](WALKTHROUGH-ASSETS.md)。
 
 对照 Cool Ghost 的游戏实录确认双鱼战后的 6 AP、Card Mod 的 80 AP、鱼鳍精制比例，以及 Elnoyle 和 Minotaur 的精制产物。Balamb 店的 Lion Heart 菜单同时列出三种材料与 2,000 Gil，图片现附在对应步骤旁。 [海滩实录](https://lparchive.org/Final-Fantasy-VIII/Update%2006/) · [改造实录](https://lparchive.org/Final-Fantasy-VIII/Update%2099/)
+
+对照 GameWith 的 GF 学习菜单核实 Ifrit Lv 10 后可学 Ammo-RF，技能需要 30 AP。灰流晴的中文实录演示投入 2 个 Energy Crystal 换 20 发 Pulse Ammo。Grendel 结算按实得数填写。低等级标准掉落为 1 个龙牙，20–29 级也可能掉 2 个。 [GameWith](https://gamewith.jp/ff8/article/show/251746) · [灰流晴的实录](https://www.bilibili.com/video/BV12MXMBeEf5/?t=18620) · [Jegged 掉落表](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html)
