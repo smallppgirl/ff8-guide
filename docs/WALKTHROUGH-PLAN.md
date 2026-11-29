@@ -52,7 +52,7 @@ Card 需要 40 AP。若菜单显示已有 20 AP，则还差 20 AP。Fastitocalon
 1. **海滩样板。** 核实 Buel、Fastitocalon-F、Card 与 Card Mod 的 AP；加入本章 AP 和 Fish Fin 清单、Fish Fin → Water 批次流程、可发布的海滩与战斗图。先在手机上验收这一章。
 2. **第一轮刷卡与狮子心。** 补齐卡片和中间产物的完整流程、实际库存、狮子心道具表和缩略图。同步用同一数据驱动章节、图鉴和武器追踪。
 3. **覆盖其余章节。** 按实机游玩顺序核对数量与掉落，逐项补全其余道具、卡图、关键场景和菜单图。保留原有章节深入讲解，在对应段落放计数、流程和图。
-4. **验证及发布。** 从已合入的 `main` 开新分支，完成 Chromium 与 WebKit 双主题和手机验收。Vercel Preview 验收后再合并。参见 [QA 验收](../TEST_PLAN.md) 和 [图片计划](../ASSETS.md)。
+4. **验证及发布。** 从 `develop` 开功能或修复分支，完成 Chromium 与 WebKit 双主题和手机验收。功能分支的 Vercel Preview 与 GitHub QA 通过后，合并至 `develop` 并复核自动部署的集成 Preview。需要正式发布时，单独评审 `develop` 到 `main` 的 PR。参见 [QA 验收](../TEST_PLAN.md) 和 [图片计划](../ASSETS.md)。
 
 ## 通过条件
 
