@@ -1204,5 +1204,65 @@
     ],
     "width": 96,
     "height": 98
+  },
+  "Garden 门卫 · 挑战卡片": {
+    "path": "https://images.steamusercontent.com/ugc/2513655779818298002/6E2646D04D41C2B837AE852AD7A77DB45DDFBC99/",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3298384589",
+    "credit": "Alex · Steam 社区",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII Remastered · 西语界面",
+    "alt": "西语版 FFVIII Remastered，Squall 在 Balamb Garden 门卫接待台前触发挑战卡片的对话",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 960,
+    "height": 540,
+    "mediaType": "image/png"
+  },
+  "Balamb 车站大厅": {
+    "path": "https://images.steamusercontent.com/ugc/2513657048842036151/E1450BCF6A609BFCFEE73B087D400917F0461176/",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3298384589",
+    "credit": "Alex · Steam 社区",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII Remastered · 西语界面",
+    "alt": "Balamb 镇车站室内，Squall 与 Quistis 站在车站大厅",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 960,
+    "height": 540,
+    "mediaType": "image/png"
+  },
+  "Galbadia Garden 世界地图": {
+    "path": "https://images.steamusercontent.com/ugc/2513657048825123341/719C5F642FA5574AE39A7DB88528FC89B99E3712/",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3298384589",
+    "credit": "Alex · Steam 社区",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII Remastered · 西语界面",
+    "alt": "从世界地图接近红色的 Galbadia Garden，画面右下显示地图位置",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 960,
+    "height": 540,
+    "mediaType": "image/png"
+  },
+  "Balamb 改造菜单示例": {
+    "path": "https://images.steamusercontent.com/ugc/2513655779820645531/807003497D77652C13B139479F936C3B052AA43D/",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3298384589",
+    "credit": "Alex · Steam 社区",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII Remastered · 西语界面",
+    "alt": "Balamb 改造店实际菜单，左侧列出材料的持有量和所需数量，右侧列出武器和价格；为一项早期武器改造示例",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 960,
+    "height": 540,
+    "mediaType": "image/png"
   }
 }

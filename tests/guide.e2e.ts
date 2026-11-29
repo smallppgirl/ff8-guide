@@ -1,17 +1,25 @@
 import { test, expect, type Page } from '@playwright/test'
 import chapters from '../src/data/chapters.json' with { type: 'json' }
+import illustrations from '../src/data/illustrations.json' with { type: 'json' }
 import { createHash } from 'node:crypto'
 import { join } from 'node:path'
 
-const imageRoute = 'https://jegged.com/img/Games/Final-Fantasy-VIII/**'
+const imageTypes = new Map(Object.values(illustrations).map(image => [
+  image.path,
+  'mediaType' in image ? image.mediaType : 'image/webp',
+]))
+const imageRoute = (url: URL) => imageTypes.has(url.href)
 const imageCache = process.env.FF8_TEST_IMAGE_CACHE
 const imageFixture = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="20"><rect width="32" height="20" fill="#385d68"/></svg>'
 
 test.beforeEach(async ({ page }) => {
   await page.route(imageRoute, route => {
     if (imageCache) {
-      const key = createHash('sha256').update(route.request().url()).digest('hex')
-      return route.fulfill({ path: join(imageCache, `${key}.webp`), contentType: 'image/webp' })
+      const url = route.request().url()
+      const contentType = imageTypes.get(url) ?? 'image/webp'
+      const key = createHash('sha256').update(url).digest('hex')
+      const extension = contentType.split('/')[1]
+      return route.fulfill({ path: join(imageCache, `${key}.${extension}`), contentType })
     }
     return route.fulfill({ contentType: 'image/svg+xml', body: imageFixture })
   })
@@ -214,6 +222,14 @@ test('displays original image references, zooms cards and preserves text if an i
   const material = page.getByRole('region', { name: '狮子心材料清单' })
   const thumbnail = material.getByRole('link', { name: /Adamantine · 同类道具图标/ })
   await expect(thumbnail.locator('img')).toHaveAttribute('src', /Item-GF\.webp$/)
+
+  await page.goto('/guide/first-cards')
+  const guard = page.getByRole('button', { name: '放大 Garden 门卫 · 挑战卡片' })
+  await guard.scrollIntoViewIfNeeded()
+  await expect(guard.locator('img')).toHaveJSProperty('complete', true)
+  await guard.click()
+  await expect(dialog.getByRole('img', { name: /门卫接待台/ })).toBeVisible()
+  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', /steamcommunity\.com\/sharedfiles/)
 })
 
 const viewports = [[320, 568], [375, 812], [390, 844], [430, 932], [768, 1024], [1024, 768], [1440, 900]]

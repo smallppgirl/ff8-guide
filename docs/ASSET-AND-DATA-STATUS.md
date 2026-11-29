@@ -48,3 +48,5 @@
 ## 私用 Preview 实图
 
 根据用户确认的私用场景，将实际卡面、场景、GF、武器和游戏道具菜单图改为浏览器直接从 Jegged 加载。参见最新的[实图覆盖](WALKTHROUGH-ASSETS.md)。上述较早章节保留此前版本的核验历史。GitHub 资产目录没有新增第三方图片文件。
+
+补图阶段逐张核实了 Steam 社区攻略的 Garden 门卫挑战、Balamb 车站、Galbadia Garden 世界地图、武器改造菜单。位置和菜单用途标在章内，资料来源见[实图覆盖](WALKTHROUGH-ASSETS.md)。
