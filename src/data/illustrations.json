@@ -1029,18 +1029,19 @@
     "mediaType": "image/jpeg"
   },
   "North Wind": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#North-Wind",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "North Wind 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://fuzzfinger.com/wp-content/uploads/2026/10/ff8-card-mod-snow-lion-north-wind-1024x576.jpg",
+    "source": "https://fuzzfinger.com/ff8-overpowered-early-guide/",
+    "credit": "Fuzzfinger Gaming",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "item-scene",
+    "version": "FFVIII Remastered · 英语界面",
+    "alt": "Card Mod 选中 Snow Lion，提示 1 张可精制成 1 个 North Wind",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 1024,
+    "height": 576,
+    "mediaType": "image/jpeg"
   },
   "Dynamo Stone": {
     "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",

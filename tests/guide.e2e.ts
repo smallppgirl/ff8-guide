@@ -285,6 +285,12 @@ test('displays original image references, zooms cards and preserves text if an i
   await dialog.getByRole('button', { name: '关闭' }).click()
 
   await page.goto('/guide/first-cards')
+  const northWind = page.locator('.recipe-line').getByRole('button', { name: '放大道具截图 North Wind' }).first()
+  await northWind.click()
+  await expect(dialog.getByRole('img', { name: /Snow Lion.*1 个 North Wind/ })).toBeVisible()
+  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', 'https://fuzzfinger.com/ff8-overpowered-early-guide/')
+  await dialog.getByRole('button', { name: '关闭' }).click()
+
   const guard = page.getByRole('button', { name: '放大 Garden 门卫 · 挑战卡片' })
   await guard.scrollIntoViewIfNeeded()
   await expect(guard.locator('img')).toHaveJSProperty('complete', true)
