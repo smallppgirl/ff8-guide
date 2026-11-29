@@ -205,7 +205,7 @@ test('displays original image references, zooms cards and preserves text if an i
 
   const water = page.getByRole('button', { name: '放大 I Mag-RF · 3 个 Fish Fin 精制 60 Water' })
   await water.scrollIntoViewIfNeeded()
-  await water.locator('img').evaluate(img => img.decode())
+  await expect.poll(() => water.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0)
   await water.click()
   await expect(dialog.getByRole('img', { name: /本批产出 60 Water/ })).toBeVisible()
   await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', /^https:\/\/lparchive\.org\//)
@@ -232,7 +232,7 @@ test('displays original image references, zooms cards and preserves text if an i
   await expect(thumbnail.locator('img')).toHaveAttribute('src', /Item-GF\.webp$/)
   const remodel = page.getByRole('button', { name: '放大 Balamb 武器店 · Lion Heart 改造菜单' })
   await remodel.scrollIntoViewIfNeeded()
-  await remodel.locator('img').evaluate(img => img.decode())
+  await expect.poll(() => remodel.locator('img').evaluate(img => img.naturalWidth)).toBeGreaterThan(0)
   await remodel.click()
   await expect(dialog.getByRole('img', { name: /售价 2000 Gil/ })).toBeVisible()
   await dialog.getByRole('button', { name: '关闭' }).click()
