@@ -4,7 +4,7 @@
 
 ## 已接入
 
-[src/data/illustrations.json](../src/data/illustrations.json) 注册了 109 个使用条目，对应 94 个不同的 HTTPS 图片文件。71 个 WebP、2 个 PNG 和 21 个 JPEG 已核对格式。每个条目记录替代文字、尺寸、版权提示、来源页与关联章节。明确写着 Remastered 的画面标明了版本。图片附有来源，场景、菜单、卡面、GF 和武器支持点击放大。
+[src/data/illustrations.json](../src/data/illustrations.json) 注册了 109 个使用条目，对应 95 个不同的 HTTPS 图片文件。71 个 WebP、2 个 PNG 和 22 个 JPEG 已核对格式。每个条目记录替代文字、尺寸、版权提示、来源页与关联章节。明确写着 Remastered 的画面标明了版本。图片附有来源，场景、菜单、卡面、GF 和武器支持点击放大。
 
 | 位置 | 页面内实际显示 | 原站出处 |
 | --- | --- | --- |
@@ -22,7 +22,9 @@
 
 已有的 Fish Fin、Dragon Fang 和 Magical Lamp 获得截图，以及 Energy Crystal、Adamantine 的精制画面，已接入对应道具。Pulse Ammo 缩略图使用 Lion Heart 改造画面，画面左侧显示 12 发的需求。 [Fish Fin](https://lparchive.org/Final-Fantasy-VIII/Update%2006/) · [Dragon Fang](https://lparchive.org/Final-Fantasy-VIII/Update%2023/) · [Magical Lamp](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html) · [狮子心材料](https://lparchive.org/Final-Fantasy-VIII/Update%2099/)
 
-North Wind、Dynamo Stone、Red Fang、Cockatrice Pinion 和 Mesmerize Blade 还缺可读的道具专属画面，链接标明「同类道具图标」。Gil 作为货币用名称显示，部分魔法也以名称和数量展示。
+North Wind 使用英文实机的 Card Mod 菜单，画面选中 Snow Lion 并显示 1 张可精制成 1 个 North Wind。 [Fuzzfinger Gaming 开局攻略](https://fuzzfinger.com/ff8-overpowered-early-guide/)
+
+Dynamo Stone、Red Fang、Cockatrice Pinion 和 Mesmerize Blade 还缺可读的道具专属画面，链接标明「同类道具图标」。Gil 作为货币用名称显示，部分魔法也以名称和数量展示。
 
 ## 表格与清单缩略图
 
