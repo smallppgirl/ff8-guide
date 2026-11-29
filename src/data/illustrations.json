@@ -1029,47 +1029,58 @@
     "mediaType": "image/jpeg"
   },
   "North Wind": {
-    "path": "https://fuzzfinger.com/wp-content/uploads/2026/10/ff8-card-mod-snow-lion-north-wind-1024x576.jpg",
-    "source": "https://fuzzfinger.com/ff8-overpowered-early-guide/",
-    "credit": "Fuzzfinger Gaming",
-    "license": "© Square Enix · 原站实机画面",
-    "kind": "item-scene",
-    "version": "FFVIII Remastered · 英语界面",
-    "alt": "Card Mod 选中 Snow Lion，提示 1 张可精制成 1 个 North Wind",
+    "path": "/images/items/original-materials.webp",
+    "credit": "原创示意图",
+    "license": "原创示意图",
+    "kind": "item-art",
+    "alt": "North Wind 原创示意图，冰晶周围环绕霜蓝色气流",
     "chapters": [
       "first-cards"
     ],
-    "width": 1024,
-    "height": 576,
-    "mediaType": "image/jpeg"
+    "width": 1536,
+    "height": 1024,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    }
   },
   "Dynamo Stone": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Dynamo-Stone",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Dynamo Stone 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "/images/items/original-materials.webp",
+    "credit": "原创示意图",
+    "license": "原创示意图",
+    "kind": "item-art",
+    "alt": "Dynamo Stone 原创示意图，深色矿石带有金色裂纹和电火花",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 1536,
+    "height": 1024,
+    "crop": {
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    }
   },
   "Red Fang": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Red-Fang",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Red Fang 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "/images/items/original-materials.webp",
+    "credit": "原创示意图",
+    "license": "原创示意图",
+    "kind": "item-art",
+    "alt": "Red Fang 原创示意图，弯曲的獠牙带有深红色尖端",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 1536,
+    "height": 1024,
+    "crop": {
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    }
   },
   "Wizard Stone": {
     "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2040/58-FFVIII_08787.jpg",
@@ -1087,18 +1098,22 @@
     "mediaType": "image/jpeg"
   },
   "Cockatrice Pinion": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Cockatrice-Pinion",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Cockatrice Pinion 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "/images/items/original-materials.webp",
+    "credit": "原创示意图",
+    "license": "原创示意图",
+    "kind": "item-art",
+    "alt": "Cockatrice Pinion 原创示意图，一根带有青绿和铜色羽片的长羽",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 1536,
+    "height": 1024,
+    "crop": {
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
   },
   "Chef’s Knife": {
     "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2057/75-FFVIII_13117.jpg",
@@ -1116,18 +1131,22 @@
     "mediaType": "image/jpeg"
   },
   "Mesmerize Blade": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Mesmerize-Blade",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Mesmerize Blade 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "/images/items/original-materials.webp",
+    "credit": "原创示意图",
+    "license": "原创示意图",
+    "kind": "item-art",
+    "alt": "Mesmerize Blade 原创示意图，带有紫色光泽的银色月牙形角刃",
     "chapters": [
       "second-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 1536,
+    "height": 1024,
+    "crop": {
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
   },
   "Steel Pipe": {
     "path": "https://lparchive.org/Final-Fantasy-VIII/Update%20100/52-FFVIII_20413.jpg",

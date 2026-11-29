@@ -285,12 +285,22 @@ test('displays original image references, zooms cards and preserves text if an i
   await dialog.getByRole('button', { name: '关闭' }).click()
 
   await page.goto('/guide/first-cards')
-  const northWind = page.locator('.recipe-line').getByRole('button', { name: '放大道具截图 North Wind' }).first()
-  await northWind.click()
-  await expect(dialog.getByRole('img', { name: /Snow Lion.*1 个 North Wind/ })).toBeVisible()
-  await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', 'https://fuzzfinger.com/ff8-overpowered-early-guide/')
-  await dialog.getByRole('button', { name: '关闭' }).click()
+  await page.getByText('Hexadragon、Imp、Cockatrice、Tonberry 的精制步骤', { exact: true }).click()
+  const artRegions = new Set<string>()
+  for (const item of ['North Wind', 'Dynamo Stone', 'Red Fang', 'Cockatrice Pinion', 'Mesmerize Blade']) {
+    if (item === 'Mesmerize Blade') await page.goto('/guide/second-cards')
+    const thumbnail = page.locator('.recipe-line').getByRole('button', { name: '放大原创道具示意图 ' + item }).first()
+    await thumbnail.click()
+    const art = dialog.getByRole('img', { name: new RegExp(item + ' 原创示意图') })
+    await expect.poll(() => art.evaluate(img => img.naturalWidth)).toBeGreaterThan(0)
+    await expect(dialog.getByText('原创示意图', { exact: true })).toBeVisible()
+    artRegions.add(await art.evaluate(img => img.style.transform))
+    if (item === 'North Wind') await dialog.screenshot({ path: test.info().outputPath('north-wind-art.png') })
+    await dialog.getByRole('button', { name: '关闭' }).click()
+  }
+  expect(artRegions.size).toBe(5)
 
+  await page.goto('/guide/first-cards')
   const guard = page.getByRole('button', { name: '放大 Garden 门卫 · 挑战卡片' })
   await guard.scrollIntoViewIfNeeded()
   await expect(guard.locator('img')).toHaveJSProperty('complete', true)
