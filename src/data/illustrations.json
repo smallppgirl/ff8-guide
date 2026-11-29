@@ -999,32 +999,34 @@
     "height": 288
   },
   "Fish Fin": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Fish-Fin",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Fish Fin 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/31-FFVIII_0772.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "海滩战斗结算的 Item received 列出 Fish Fin，数量为 3",
     "chapters": [
       "beach"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Windmill": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Windmill",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Windmill 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%20108/80-FFVIII_21722.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%20108/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "结算界面的 Item received 列出 2 个 Windmill",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "North Wind": {
     "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
@@ -1069,18 +1071,19 @@
     "height": 92
   },
   "Wizard Stone": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Wizard-Stone",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Wizard Stone 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2040/58-FFVIII_08787.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2040/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "结算界面的 Item received 列出 4 个 Wizard Stone",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Cockatrice Pinion": {
     "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
@@ -1097,18 +1100,19 @@
     "height": 92
   },
   "Chef’s Knife": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Chefs-Knife",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Chef’s Knife 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2057/75-FFVIII_13117.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2057/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Tonberry 战斗结算列出 1 把 Chef’s Knife",
     "chapters": [
       "first-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Mesmerize Blade": {
     "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
@@ -1125,88 +1129,94 @@
     "height": 92
   },
   "Steel Pipe": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Steel Pipe 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%20100/52-FFVIII_20413.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%20100/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "对 Wendigo 使用 Mug 后，画面上方提示偷到了 2 根 Steel Pipe",
     "chapters": [
       "second-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Inferno Fang": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Inferno Fang 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2073/94-FFVIII_16854.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2073/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "战斗结算列出 2 个 Inferno Fang，下方说明可让 Quistis 学会 Fire Breath",
     "chapters": [
       "second-cards"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Energy Crystal": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Energy Crystal 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/4-FFVIII_20215.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Card Mod 选中 Elnoyle，顶部显示 10 张可精制成 1 个 Energy Crystal",
     "chapters": [
       "lion-heart"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Dragon Fang": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Dragon-Fang",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Dragon Fang 在图源资料中使用的 FFVIII 杂项道具图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2023/28-FFVIII_5056.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2023/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "实机结算界面显示本场 Grendel 战斗获得 2 个 Dragon Fang",
     "chapters": [
       "lion-heart"
     ],
-    "width": 92,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Pulse Ammo": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Ammo.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Ammunition.html#Pulse-Ammo",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Pulse Ammo 使用的 FFVIII 弹药分类图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/6-FFVIII_20218.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Lion Heart 改造菜单左边列出 Pulse Ammo，需求 12 发",
     "chapters": [
       "lion-heart"
     ],
-    "width": 94,
-    "height": 92
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Adamantine": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-GF.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/GF-Ability.html#Adamantine",
-    "credit": "Jegged",
-    "license": "© Square Enix · 原站图片",
-    "kind": "item",
-    "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Adamantine 使用的 FFVIII GF 能力道具分类图标",
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/5-FFVIII_20216.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "item-scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Card Mod 选中 Minotaur，顶部显示 1 张可精制成 10 个 Adamantine",
     "chapters": [
       "lion-heart"
     ],
-    "width": 96,
-    "height": 98
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
   },
   "Garden 门卫 · 挑战卡片": {
     "path": "https://images.steamusercontent.com/ugc/2513655779818298002/6E2646D04D41C2B837AE852AD7A77DB45DDFBC99/",

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import { ArrowDown, ImageOff, X } from 'lucide-react'
 import illustrations from './data/illustrations.json'
 
@@ -23,11 +24,18 @@ export function Thumbnail({ title, label = title, fallback = null }: {
 }) {
   const image = illustrationFor(title)
   const [failedPath, setFailedPath] = useState<string>()
+  const [open, setOpen] = useState(false)
   if (!image || failedPath === image.path) return fallback
+  const thumbnail = <img src={image.path} width={image.width} height={image.height} alt="" loading="lazy"
+    decoding="async" referrerPolicy="no-referrer" onError={() => setFailedPath(image.path)} />
+  if (image.kind === 'item-scene') return <>
+    <button className="thumbnail" data-kind={image.kind} type="button" aria-label={`放大道具截图 ${label}`}
+      aria-haspopup="dialog" onClick={() => setOpen(true)}>{thumbnail}</button>
+    {open && createPortal(<IllustrationPreview title={label} image={image} close={() => setOpen(false)} />, document.body)}
+  </>
   return <a className="thumbnail" data-kind={image.kind} href={image.source} target="_blank" rel="noreferrer"
     aria-label={`${label} · ${image.kind === 'item' ? '同类道具图标' : '实图'}来源 ${image.credit}`}>
-    <img src={image.path} width={image.width} height={image.height} alt="" loading="lazy"
-      decoding="async" referrerPolicy="no-referrer" onError={() => setFailedPath(image.path)} />
+    {thumbnail}
   </a>
 }
 
@@ -38,8 +46,8 @@ export function IllustratedLabel({ name, image = name }: { name: string; image?:
 export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null)
   useEffect(() => { dialog.current?.showModal() }, [])
-  return <dialog ref={dialog} aria-label={title} onCancel={close}>
-    <header className="spread"><h2>{title}</h2><button className="icon-button" aria-label="关闭" onClick={close}><X size={20} /></button></header>
+  return <dialog ref={dialog} aria-label={title} onClose={close}>
+    <header className="spread"><h2>{title}</h2><button className="icon-button" aria-label="关闭" type="button" onClick={() => dialog.current?.close()}><X size={20} /></button></header>
     {children}
   </dialog>
 }
@@ -59,6 +67,14 @@ function GamePicture({ image, eager, expanded, onError }: {
   return <span className="game-image-frame" style={{ aspectRatio: crop.width / crop.height }}>{picture}</span>
 }
 
+function IllustrationPreview({ title, image, close }: { title: string; image: Illustration; close: () => void }) {
+  return <Modal title={title} close={close}>
+    <GamePicture image={image} expanded />
+    <p className="muted">{image.license} · {image.version}</p>
+    <a href={image.source} target="_blank" rel="noreferrer">查看原站资料</a>
+  </Modal>
+}
+
 export function Figure({ title, eager = false, hideMissing = false }: { title: string; eager?: boolean; hideMissing?: boolean }) {
   const image = illustrationFor(title)
   const [failed, setFailed] = useState(false)
@@ -68,11 +84,7 @@ export function Figure({ title, eager = false, hideMissing = false }: { title: s
     {image && !failed ? <button className="image-button" type="button" aria-label={`放大 ${title}`} onClick={() => setOpen(true)}>
       <GamePicture image={image} eager={eager} onError={() => setFailed(true)} />
     </button> : <div className="image-fallback"><ImageOff size={19} aria-hidden="true" /><span>{title}</span><small>{image ? '在线图片暂不可用' : '暂无原图'}</small></div>}
-    {open && image && <Modal title={title} close={() => setOpen(false)}>
-      <GamePicture image={image} expanded />
-      <p className="muted">{image.license} · {image.version}</p>
-      <a href={image.source} target="_blank" rel="noreferrer">查看原站资料</a>
-    </Modal>}
+    {open && image && <IllustrationPreview title={title} image={image} close={() => setOpen(false)} />}
     {image && <figcaption><span>{title}</span><a href={image.source} target="_blank" rel="noreferrer" aria-label={`${title} · 图片来源 ${image.credit}`}>{image.credit}</a></figcaption>}
   </figure>
 }
