@@ -288,6 +288,17 @@ test('displays original image references, zooms cards and preserves text if an i
   await guard.click()
   await expect(dialog.getByRole('img', { name: /门卫接待台/ })).toBeVisible()
   await expect(dialog.getByRole('link', { name: '查看原站资料' })).toHaveAttribute('href', /steamcommunity\.com\/sharedfiles/)
+  await dialog.getByRole('button', { name: '关闭' }).click()
+
+  const gasStation = page.getByRole('region', { name: '镇口加油站刷主力卡' })
+  await expect(gasStation.getByRole('img', { name: /黄色 Gas Station 招牌/ })).toBeVisible()
+  await expect(gasStation).toContainText('租车点前找女孩')
+  const station = page.getByRole('region', { name: '车站找卡片女王看交易规则' })
+  await expect(station.getByRole('img', { name: /火车站台阶旁穿红色上衣的卡片女王/ })).toBeVisible()
+  await station.getByRole('link', { name: '查看 All 交易规则的操作' }).click()
+  await expect(page).toHaveURL(/\/guide\/triple-triad$/)
+  await page.getByRole('link', { name: '查看两处实机位置' }).click()
+  await expect(page).toHaveURL(/\/guide\/first-cards$/)
 })
 
 const viewports = [[320, 568], [375, 812], [390, 844], [430, 932], [768, 1024], [1024, 768], [1440, 900]]

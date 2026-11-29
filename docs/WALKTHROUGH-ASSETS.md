@@ -26,4 +26,4 @@ Cool Ghost 的英文实录补了 10 张 640×480 的 JPEG。三章把实图放�
 
 GameWith 的 Ifrit 实机图显示 Ammo-RF 的 30 AP 需求，Grendel 截图标出树林左缘。灰流晴的中文实录在约 5:10:20 展示弹药精制，投入 2 个能量结晶体，产出 20 发波动弹。攻略显示原站预览帧的游戏菜单，图片来源指向实际操作段落。 [GameWith 狮子心攻略](https://gamewith.jp/ff8/article/show/251746) · [灰流晴的精制操作](https://www.bilibili.com/video/BV12MXMBeEf5/?t=18620)
 
-镇入口女孩的对局画面仍待补图。章节用加油站实景定位，并提供有挑战截图的 Garden 宿舍走廊 Blitz 牌手。 [天幻网开局攻略](https://www.ffsky.com/article/bc0_a3532.aspx) · [宿舍牌手实录](https://lparchive.org/Final-Fantasy-VIII/Update%2006/)
+第一轮刷卡并排展示镇口加油站与车站外的卡片女王，两处各有实机定位图和用途说明。镇口女孩的对局画面仍待补图，也可以按 Garden 宿舍走廊的挑战截图找到 Blitz 牌手。 [天幻网全卡片攻略](https://www.ffsky.com/article/bc0_a3545.aspx) · [繁中开局攻略](https://eternalwindfinalfantasy.blogspot.com/2008/11/ff8_17.html) · [宿舍牌手实录](https://lparchive.org/Final-Fantasy-VIII/Update%2006/)

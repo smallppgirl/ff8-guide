@@ -183,9 +183,10 @@
     "license": "© Square Enix · 原站图片",
     "kind": "scene",
     "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Balamb 车站外的卡片女王",
+    "alt": "Balamb 火车站台阶旁穿红色上衣的卡片女王，屏幕显示是否要挑战她",
     "chapters": [
-      "triple-triad"
+      "triple-triad",
+      "first-cards"
     ],
     "width": 912,
     "height": 640

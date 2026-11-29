@@ -250,6 +250,8 @@ dialog p { margin-block: 9px; }
 .game-figure { min-width: 0; }
 .game-figure .image-button { display: grid; place-items: center; width: 100%; max-height: none; overflow: hidden; background: var(--wash); border: 1px solid var(--line); }
 .game-figure .image-button img { display: block; width: 100%; height: auto; }
+.player-locations .image-button { aspect-ratio: 4 / 3; }
+.player-locations .image-button img { height: 100%; object-fit: contain; }
 .game-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem .8rem; }
 .game-figure figcaption a { flex: 0 0 auto; }
 .game-figure-card .image-button, .game-figure-gf .image-button, .game-figure-monster .image-button, .game-figure-weapon .image-button { padding: .4rem; }
