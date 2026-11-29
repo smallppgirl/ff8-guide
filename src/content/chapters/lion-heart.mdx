@@ -1,12 +1,7 @@
 export const intro = '狮子心是 Disc 1 的后续目标。第一轮逛 Garden 时就能开始攒牌，等三种材料都齐了再一次改造。'
 export const inlineTasks = true
 
-| 材料 | 要带多少 | 可以从哪里来 |
-| --- | --- | --- |
-| Adamantine | 1 | 把 Brothers 奖励的 Minotaur 卡精制成 10 个 |
-| Dragon Fang | 4 | 低等级 Grendel 战斗掉落 |
-| Pulse Ammo | 12 | 2 个 Energy Crystal 精制为 20 发 |
-| Gil | 2000 | 武器店改造费 |
+<MaterialChecklist />
 
 <ToolLink to="/database/weapons">打开材料追踪</ToolLink>
 
@@ -14,13 +9,41 @@ export const inlineTasks = true
 
 在 Balamb Garden 食堂找后排 **Trepie** 对局，目标是 20 张 **Elnoyle**。每 10 张才能做 1 个 Energy Crystal；只有八九张时精制结果还是零。把 **Ifrit** 培养到 Lv 10 并学会 **Ammo-RF** 后，再转换水晶。20 发只需要交 12 发。
 
-<RouteDiagram title="弹药精制走向" stops={['20 Elnoyle', 'Card Mod → 2 Energy Crystal', 'Ammo-RF → 20 Pulse Ammo']} />
+<GameImage title="食堂 Trepie 对局位置" />
+
+打开主菜单的 **Ability → Card Mod**，选 **Elnoyle**。实机图上方的提示会写出「10 张精制成 1 个 Energy Crystal」。
+
+<GameImage title="Card Mod · 10 张 Elnoyle 换 1 个 Energy Crystal" />
+
+日文版把 Ammo-RF 写成 **弾薬精製**。Ifrit 达到 **Lv 10** 后，在 **GF → Learn** 选这项能力，再赚 **30 AP**。还在 Balamb 时，可以用下方计划记录海滩战斗。
+
+<GameImage title="Ifrit 学习菜单 · Ammo-RF 需要 30 AP" />
+
+<SkillPlan gfId="ifrit" skill="Ammo-RF" />
+
+学会后在 **Ability → Ammo-RF** 选 **Energy Crystal**。确认 **1 个水晶换 10 发 Pulse Ammo**，再按批次精制。下图是中文实录中的精制菜单，图片来源会跳到原片的操作段落，可以看到用 2 个「能量结晶体」做出 20 发「波动弹」。页面里的记录键用来同步游戏里已经做完的批次。
+
+<GameImage title="Ammo-RF · 弹药精制" />
+
+<RefinementFlow id="elnoyle" target={12} />
 
 <StepChecks ids="refine-crystals refine-pulse-ammo" />
 
 ## 2. 到 Galbadia Garden 附近找 Grendel
 
-等剧情开放 Galbadia Garden 一带，在附近树林找 **Grendel**。低等级组的掉落表含 **Dragon Fang**；击败它再看战后结算。用 **Mug** 拿到的是偷窃栏的东西，而这一条路线需要战后掉落。刷到 4 个即可离开。
+等剧情开放 Galbadia Garden 一带，在附近树林找 **Grendel**。沿图中标出的树林左缘贴着山壁移动，直到遇敌。走进树林中央时，容易撞上其他编成。
+
+<div className="figure-grid">
+  <GameImage title="Galbadia Garden 世界地图" />
+  <GameImage title="Grendel · 贴着树林左侧山壁找怪" />
+</div>
+
+Lv 1–19 的通常掉落可能是 **Dragon Fang ×1** 或 **Dragon Fin ×1**。每次拿到 1 个龙牙，就需要 4 次成功掉落。Lv 20–29 也有机会掉 **Dragon Fang ×2**，截图里的结算就是 2 个。**Mug** 拿到的是 Dragon Fin。低等级路线用 **Card** 结束战斗也能获得龙牙，按 **Item received** 记下实际数量。
+
+<div className="figure-grid">
+  <GameImage title="Grendel" />
+  <GameImage title="Grendel 结算 · Dragon Fang 掉落" />
+</div>
 
 <StepChecks ids="collect-fangs" />
 
@@ -28,11 +51,24 @@ export const inlineTasks = true
 
 进入无名王之墓，完成 **Brothers** 的战斗后领取 **Minotaur** 卡，准备好才用 **Card Mod** 换 Adamantine。进精制菜单前先存档，确认愿意交掉这张稀有卡。
 
+<div className="figure-grid">
+  <GameImage title="无名王之墓入口" />
+  <GameImage title="Brothers 战斗" />
+</div>
+
+<GameImage title="Card Mod · 1 张 Minotaur 换 10 个 Adamantine" />
+
+<RefinementFlow id="minotaur" target={1} />
+
 <StepChecks ids="obtain-minotaur refine-adamantine" />
 
 ## 4. 进武器改造店
 
 材料和 2,000 Gil 都齐了，就到武器改造店选择 **Lionheart**。武器杂志可以查看配方，改造时看你实际携带的材料。完成后在 Squall 的装备状态确认武器名称。
+
+<GameImage title="Balamb 武器店 · Lion Heart 改造菜单" />
+
+左侧每种材料下面先显示需求，再显示持有量。例如 **Pulse Ammo** 下的 **12、20** 表示需要 12 发，身上有 20 发。右侧选中 **Lion Heart** 后，确认价格为 **2,000 Gil**。
 
 <SourceImage
   title="对照 · Lionheart 武器图和材料表"

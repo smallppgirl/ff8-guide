@@ -26,4 +26,8 @@ npm run test:e2e
 
 ## 发布
 
-现有生产站点为 https://ff8-opening-guide-pm-3d47.vercel.app 。请在该域名对应的 Vercel 项目核对仓库和默认分支，先部署功能分支到 Preview。确认深链接、两套主题、两个浏览器、同源恢复、离线功能及素材许可后再安排生产发布。
+- 从 `develop` 开功能或修复分支，并将 PR 的目标设为 `develop`。在功能分支的 Vercel Preview 检查深链接、主题、离线与相关操作，等 GitHub QA 通过后合并。
+- 合并到 `develop` 后，Vercel 自动更新该分支受登录保护的 Preview。平时使用这个分支的固定地址，浏览器进度留在同一个域名。[develop 私用 Preview](https://ff8-opening-guide-git-develop-pm-3d47.vercel.app)
+- `main` 是 Vercel Production Branch。需要发布时，另开 `develop` 到 `main` 的 PR，并单独确认生产发布。[现有正式站](https://ff8-opening-guide-pm-3d47.vercel.app)
+
+进度按域名保存在浏览器。换到 `develop` Preview 时，可在旧 Preview 的设置中导出 JSON，再到新地址导入。

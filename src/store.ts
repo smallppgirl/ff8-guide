@@ -1,7 +1,8 @@
 import { create } from 'zustand'
 import tasks from './data/tasks.json'
 import chapters from './data/chapters.json'
-import { cards, gfs, materials, positiveCount } from './data/catalog'
+import { cards, collectionCards, collectionGoals, gfs, materials, positiveCount } from './data/catalog'
+import { recipeMaterialKeys } from './data/quantities'
 
 export const storageKey = 'ff8guide-v2'
 type Theme = 'system' | 'light' | 'dark'
@@ -12,13 +13,14 @@ type Progress = {
   theme: Theme
   tasks: Record<string, boolean>
   skills: Record<string, boolean>
+  skillAp: Record<string, number>
   cards: Record<string, number>
   materials: Record<string, number>
   lastChapter: string
 }
 
 function empty(): Progress {
-  return { schemaVersion: 2, mode: 'fast', theme: 'system', tasks: {}, skills: {}, cards: {}, materials: {}, lastChapter: 'versions' }
+  return { schemaVersion: 2, mode: 'fast', theme: 'system', tasks: {}, skills: {}, skillAp: {}, cards: {}, materials: {}, lastChapter: 'versions' }
 }
 
 const skillKeys = gfs.flatMap(gf => gf.skills.map(([name]) => `${gf.id}/${name}`))
@@ -45,8 +47,9 @@ export function validate(raw: unknown): Progress {
     lastChapter: raw.lastChapter,
     tasks: readMap<boolean>(raw.tasks, tasks.map(task => task.id), value => typeof value === 'boolean'),
     skills: readMap<boolean>(raw.skills, skillKeys, value => typeof value === 'boolean'),
-    cards: readMap<number>(raw.cards, cards.map(card => card.id), positiveCount),
-    materials: readMap<number>(raw.materials, materials.map(material => material.id), positiveCount),
+    skillAp: readMap<number>(raw.skillAp === undefined ? {} : raw.skillAp, skillKeys, positiveCount),
+    cards: readMap<number>(raw.cards, collectionCards.map(card => card.id), positiveCount),
+    materials: readMap<number>(raw.materials, [...materials.map(material => material.id), ...recipeMaterialKeys, ...Object.values(collectionGoals).flat().map(item => item.id)], positiveCount),
   }
 }
 

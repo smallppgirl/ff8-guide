@@ -13,10 +13,12 @@ export const inlineTasks = true
   href="https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00016-Balamb-Garden-Classroom-Study-Panel.webp"
 />
 
+<GameImage title="二楼领卡学生" />
+
 | 角色 | 装备 GF | 先学什么 | 用途 |
 | --- | --- | --- | --- |
-| Quistis | Quezacotl | Card · 40 AP | 把怪物变成卡片，开启 Card Mod 的学习路线 |
-| Squall | Shiva | I Mag-RF · 30 AP | 把 Fish Fin 精制为 Water |
+| <IllustratedLabel name="Quistis" image="Quistis 角色" /> | <IllustratedLabel name="Quezacotl" image="Quezacotl GF" /> | Card · 40 AP | 把怪物变成卡片，开启 Card Mod 的学习路线 |
+| <IllustratedLabel name="Squall" image="Squall 角色" /> | <IllustratedLabel name="Shiva" image="Shiva GF" /> | I Mag-RF · 30 AP | <span className="table-notes"><IllustratedLabel name="Fish Fin" /><span>精制成 Water</span></span> |
 
 在 `GF → Learn` 里选中学习项目。回到 `Junction`，给两人配置 **Draw、Magic、GF**，确保进战斗后能抽魔法和召唤。
 
@@ -28,11 +30,20 @@ export const inlineTasks = true
 
 检查角色已开放的融合槽。Quistis 可把 Fire 融进 **Mag**，提高抽取效率；Squall 可把 Cure 融进 **Spr**，但要给自己留够战斗中使用的 Cure。
 
+<div className="figure-grid">
+  <GameImage title="Bite Bug" />
+  <GameImage title="Glacial Eye" />
+</div>
+
+<CollectionChecklist group="starter" />
+
 <StepChecks ids="draw-starter-magic" />
 
 ## 3. 进入炎洞，击败 Ifrit
 
 带着 Quistis 抵达 **Fire Cavern** 门口再选择时间。熟悉路线时可选 10 分钟，第一次玩也可以选更宽裕的时限。向洞内推进时尽量避开小怪。对战中让 Squall 召唤 **Shiva**，Quistis 用 **Blizzard**；需要恢复时可以用 Cure。
+
+<GameImage title="炎洞入口" />
 
 <SourceImage
   title="认怪 · 炎洞尽头的 Ifrit"
@@ -43,3 +54,5 @@ export const inlineTasks = true
 胜利后拿到 **Ifrit GF、Ifrit 卡和 20 AP**。把 Ifrit 装给 Squall，先安排 **F Mag-RF**。如果 Quezacotl 一开始就在学 Card，这时技能已经走了一半。
 
 <StepChecks ids="defeat-ifrit" />
+
+<SkillPlan gfId="quezacotl" skill="Card" area="cavern" />

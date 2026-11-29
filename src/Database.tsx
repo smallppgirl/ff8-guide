@@ -1,21 +1,22 @@
 import { useState } from 'react'
-import { BookMarked, Layers2, FlaskConical, Minus, Plus, Swords, Zap } from 'lucide-react'
+import { BookMarked, FlaskConical, Minus, Plus, Swords, Zap } from 'lucide-react'
 import { Link, NavLink, Navigate, useParams } from 'react-router-dom'
-import { attributes, cards, cardYield, gfs, magic, materials, positiveCount, type Attribute } from './data/catalog'
+import { attributes, collectionCards, cardYield, gfs, magic, positiveCount, type Attribute } from './data/catalog'
 import { Check, Figure, Meter, Modal } from './ui'
 import { useProgress } from './store'
+import { MaterialChecklist, RefinementFlow, SkillPlan } from './QuantityTools'
 
 const categories = [['cards', '卡片'], ['gf', 'GF'], ['magic', '融合'], ['monsters', '怪物'], ['weapons', '武器'], ['versions', '版本']]
 
 export function CardCatalog() {
   const { progress, save } = useProgress()
-  const [selected, setSelected] = useState<typeof cards[number]>()
+  const [selected, setSelected] = useState<typeof collectionCards[number]>()
   return <>
     <div className="spread"><h2>Triple Triad 卡片</h2><label className="inline-field">路线 <select value={progress.mode} onChange={event => save({ mode: event.target.value === 'full' ? 'full' : 'fast' })}>
       <option value="fast">快速强化</option><option value="full">极限开局</option>
     </select></label></div>
     <p className="muted">数量为当前持有。精制产量为理论总量，单角色每种魔法最多持有 100 个。</p>
-    <div className="catalog-grid">{cards.map(card => {
+    <div className="catalog-grid">{collectionCards.map(card => {
       const count = progress.cards[card.id] ?? 0
       const target = card.target[progress.mode === 'full' ? 1 : 0]
       function change(delta: number) {
@@ -23,10 +24,9 @@ export function CardCatalog() {
         if (positiveCount(next)) save({ cards: { ...progress.cards, [card.id]: next } })
       }
       return <section className="panel catalog-card" key={card.id}>
-        <div className="catalog-icon"><Layers2 size={26} aria-hidden="true" /></div>
         <Figure title={`${card.name} 卡片`} hideMissing />
         <button className="text-button card-title" onClick={() => setSelected(card)}>{card.name}</button>
-        <p>可精制 <strong>{cardYield(count, card)}</strong> {card.result}</p>
+        {'group' in card && <p>可精制 <strong>{cardYield(count, card)}</strong> {card.result}</p>}
         {target > 0 && <Meter value={count} max={target} label={`${card.name} 收集进度`} />}
         <div className="counter"><button aria-label={`减少 ${card.name}`} disabled={count === 0} onClick={() => change(-1)}><Minus size={18} /></button>
           <output aria-label={`${card.name} 当前持有`}>{count}{target > 0 ? ` / ${target}` : ''}</output>
@@ -35,7 +35,7 @@ export function CardCatalog() {
     })}</div>
     {selected && <Modal title={selected.name} close={() => setSelected(undefined)}>
       <Figure title={`${selected.name} 卡片`} /><p><strong>获取地点</strong> · {selected.source}</p>
-      <p><strong>精制</strong> · {selected.group} 张卡 → {selected.item} → {selected.ability} → {selected.yield} × {selected.result}</p>
+      <RefinementFlow id={selected.id} compact />
     </Modal>}
   </>
 }
@@ -54,30 +54,26 @@ export function GFTracker() {
       {gf.skills.map(([name, ap, prerequisite]) => {
         const key = `${gf.id}/${name}`
         return ap === 0 ? <p className="initial" key={key}>{name} · 初始</p> :
-          <Check key={key} label={prerequisite ? `${name} · 前置 ${prerequisite}` : name} checked={!!progress.skills[key]} aside={`${ap} AP`}
+          <div className="gf-skill" key={key}><Check label={prerequisite ? `${name} · 前置 ${prerequisite}` : name} checked={!!progress.skills[key]} aside={`${ap} AP`}
             change={checked => save({ skills: { ...progress.skills, [key]: checked } })} />
+          {!learned([name, ap]) && <details><summary>计算 {name} 剩余 AP</summary><SkillPlan gfId={gf.id} skill={name} area="both" compact /></details>}
+          </div>
       })}
     </section>
   })}</div>
 }
 
 export function WeaponTracker() {
-  const { progress, save } = useProgress()
-  const ready = materials.every(item => (progress.materials[item.id] ?? 0) >= item.target)
-  return <section className="panel"><div className="spread"><h2><Swords size={25} /> Lion Heart</h2><span className="tag">{ready ? '材料已集齐' : '收集中'}</span></div>
-    <p>在 Disc 1 收齐三种材料，带 2,000 Gil 到武器改造店。</p>
-    <Figure title="Lion Heart" hideMissing />
-    <div className="material-diagram" aria-label="三种材料合成 Lion Heart"><div>{materials.slice(0, 3).map(item => <span key={item.id}>{item.name} × {item.target}</span>)}</div><strong>↓ Lion Heart</strong></div>
-    {materials.map(item => {
-      const value = progress.materials[item.id] ?? 0
-      return <div className="material" key={item.id}><label className="spread">
-        <span>{item.name} <small> / {item.target}</small></span>
-        <input type="number" min="0" step="1" value={value} onChange={event => {
-          const next = Number(event.target.value)
-          if (positiveCount(next)) save({ materials: { ...progress.materials, [item.id]: next } })
-        }} /></label><p className="muted">{item.source}</p><Meter value={value} max={item.target} label={`${item.name} 收集进度`} /></div>
-    })}
-  </section>
+  return <div className="stack">
+    <section className="panel"><h2><Swords size={25} /> Lion Heart</h2>
+      <p>带上 1 个 Adamantine、4 个 Dragon Fang、12 发 Pulse Ammo 和 2,000 Gil，到武器改造店。</p>
+      <Figure title="Lion Heart" hideMissing />
+      <Link to="/guide/lion-heart">查看收集路线和精制步骤 →</Link>
+    </section>
+    <MaterialChecklist />
+    <RefinementFlow id="elnoyle" target={12} />
+    <RefinementFlow id="minotaur" target={1} />
+  </div>
 }
 
 function MagicCalculator() {
@@ -104,6 +100,7 @@ function MagicCalculator() {
 }
 
 const enemies = [
+  ['Buel', '炎之洞窟 · 每只 1 AP。'],
   ['Bite Bug', 'Balamb Garden 外 · 抽取 Fire；可尝试 Card。'],
   ['Glacial Eye', 'Balamb Garden 外 · 抽取 Blizzard 和 Cure。'],
   ['Ifrit', '炎洞 · 冰属性攻击与 Shiva。'],
@@ -116,7 +113,7 @@ const enemies = [
   ['Grendel', 'Galbadia Garden 附近 · 低等级掉落 Dragon Fang。'],
 ]
 function Monsters() {
-  return <div className="stack">{enemies.map(([name, notes]) => <section className="panel" key={name}><h2>{name}</h2><p>{notes}</p></section>)}</div>
+  return <div className="stack">{enemies.map(([name, notes]) => <section className="panel" key={name}><h2>{name}</h2><Figure title={name} hideMissing /><p>{notes}</p></section>)}</div>
 }
 
 export function Database() {

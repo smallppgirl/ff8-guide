@@ -2,9 +2,10 @@ import { useEffect, type ReactNode } from 'react'
 import type { MDXProps } from 'mdx/types'
 import { ArrowLeft, ArrowRight, BookOpen, Compass, Heart, Shield, Sparkles } from 'lucide-react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { Check, Figure, Flow, Meter } from './ui'
+import { Check, Figure, Flow, IllustratedLabel, Meter } from './ui'
 import { useProgress } from './store'
-import { RouteDiagram, SourceImage, StepChecks, Tip, ToolLink } from './Walkthrough'
+import { BeachMap, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink } from './Walkthrough'
+import { CardTargets, CollectionChecklist, MaterialChecklist, RefinementFlow, SkillPlan, TrainingPlan } from './QuantityTools'
 import chapters from './data/chapters.json'
 import tasks from './data/tasks.json'
 
@@ -14,7 +15,8 @@ const content = import.meta.glob<{
   intro?: string
 }>('./content/chapters/*.mdx', { eager: true })
 const components: MDXProps['components'] = {
-  RouteDiagram, SourceImage, StepChecks, Tip, ToolLink,
+  BeachMap, GameImage: Figure, IllustratedLabel, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink,
+  CardTargets, CollectionChecklist, MaterialChecklist, RefinementFlow, SkillPlan, TrainingPlan,
   table: ({ children }: { children?: ReactNode }) => <div className="table-scroll" tabIndex={0} role="region" aria-label="攻略参考表"><table>{children}</table></div>,
 }
 const time: Record<string, string> = { 'fire-cavern': '20–35 分钟', beach: '25–50 分钟', 'triple-triad': '20–40 分钟', 'first-cards': '30–60 分钟', dollet: '30–60 分钟', 'radio-tower': '10–20 分钟', escape: '5–10 分钟', diablos: '30–45 分钟', 'second-cards': '40–90 分钟', training: '按需练习', 'lion-heart': 'Disc 1 后续' }

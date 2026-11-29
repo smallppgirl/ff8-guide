@@ -2,8 +2,38 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { ArrowDown, ImageOff, X } from 'lucide-react'
 import illustrations from './data/illustrations.json'
 
-type Illustration = { path: string; source: string; credit: string; license: string; version: string }
+type Illustration = {
+  path: string
+  source: string
+  credit: string
+  license: string
+  version: string
+  alt: string
+  kind: string
+  chapters: string[]
+  width?: number
+  height?: number
+  crop?: { x: number; y: number; width: number; height: number }
+}
 const imageCatalog: Record<string, Illustration> = illustrations
+export const illustrationFor = (title: string) => imageCatalog[title]
+
+export function Thumbnail({ title, label = title, fallback = null }: {
+  title: string; label?: string; fallback?: ReactNode
+}) {
+  const image = illustrationFor(title)
+  const [failedPath, setFailedPath] = useState<string>()
+  if (!image || failedPath === image.path) return fallback
+  return <a className="thumbnail" data-kind={image.kind} href={image.source} target="_blank" rel="noreferrer"
+    aria-label={`${label} · ${image.kind === 'item' ? '同类道具图标' : '实图'}来源 ${image.credit}`}>
+    <img src={image.path} width={image.width} height={image.height} alt="" loading="lazy"
+      decoding="async" referrerPolicy="no-referrer" onError={() => setFailedPath(image.path)} />
+  </a>
+}
+
+export function IllustratedLabel({ name, image = name }: { name: string; image?: string }) {
+  return <span className="illustrated-label"><Thumbnail title={image} label={name} /><span>{name}</span></span>
+}
 
 export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null)
@@ -14,18 +44,36 @@ export function Modal({ title, children, close }: { title: string; children: Rea
   </dialog>
 }
 
+function GamePicture({ image, eager, expanded, onError }: {
+  image: Illustration; eager?: boolean; expanded?: boolean; onError?: () => void
+}) {
+  const { path, alt, crop, width, height } = image
+  const region = crop && width && height ? {
+    width: `${width / crop.width * 100}%`,
+    transform: `translate(${-crop.x / width * 100}%, ${-crop.y / height * 100}%)`,
+  } : undefined
+  const picture = <img className={expanded && !region ? 'full-game-image' : undefined}
+    src={path} alt={alt} width={width} height={height} style={region} referrerPolicy="no-referrer"
+    loading={eager || expanded ? 'eager' : 'lazy'} decoding="async" onError={onError} />
+  if (!crop || !region) return picture
+  return <span className="game-image-frame" style={{ aspectRatio: crop.width / crop.height }}>{picture}</span>
+}
+
 export function Figure({ title, eager = false, hideMissing = false }: { title: string; eager?: boolean; hideMissing?: boolean }) {
-  const image = imageCatalog[title]
-  const src = image?.path
+  const image = illustrationFor(title)
   const [failed, setFailed] = useState(false)
   const [open, setOpen] = useState(false)
   if (!image && hideMissing) return null
-  return <figure>
-    {src && !failed ? <button className="image-button" aria-label={`放大 ${title}`} onClick={() => setOpen(true)}>
-      <img src={src} alt={title} loading={eager ? 'eager' : 'lazy'} onError={() => setFailed(true)} />
-    </button> : <div className="image-fallback"><ImageOff size={19} aria-hidden="true" /><span>{title}</span><small>图片暂缺</small></div>}
-    {image && <figcaption>{title} · <a href={image.source} target="_blank" rel="noreferrer">{image.credit}</a> · {image.license} · {image.version}</figcaption>}
-    {open && src && <Modal title={title} close={() => setOpen(false)}><img src={src} alt={title} /></Modal>}
+  return <figure className={`game-figure ${image ? `game-figure-${image.kind}` : ''}`}>
+    {image && !failed ? <button className="image-button" type="button" aria-label={`放大 ${title}`} onClick={() => setOpen(true)}>
+      <GamePicture image={image} eager={eager} onError={() => setFailed(true)} />
+    </button> : <div className="image-fallback"><ImageOff size={19} aria-hidden="true" /><span>{title}</span><small>{image ? '在线图片暂不可用' : '暂无原图'}</small></div>}
+    {open && image && <Modal title={title} close={() => setOpen(false)}>
+      <GamePicture image={image} expanded />
+      <p className="muted">{image.license} · {image.version}</p>
+      <a href={image.source} target="_blank" rel="noreferrer">查看原站资料</a>
+    </Modal>}
+    {image && <figcaption><span>{title}</span><a href={image.source} target="_blank" rel="noreferrer" aria-label={`${title} · 图片来源 ${image.credit}`}>{image.credit}</a></figcaption>}
   </figure>
 }
 

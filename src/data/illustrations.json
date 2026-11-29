@@ -1,1 +1,1572 @@
-{}
+{
+  "Balamb Garden 外景": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00122-Balamb-Garden.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "游戏画面中的 Balamb Garden 外景和入口",
+    "chapters": [
+      "versions",
+      "route",
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "认路 · 教室的学习电脑": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00016-Balamb-Garden-Classroom-Study-Panel.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Squall 在教室学习电脑前，调查屏幕后可领取 GF",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "二楼领卡学生": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00023-Balamb-Garden-2F-Card-Player.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb Garden 二楼靠近电梯的初始卡赠送学生",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "炎洞入口": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00041-Fire-Cavern-Entrance.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Fire Cavern 入口，与门口两名考官交谈",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "认怪 · 炎洞尽头的 Ifrit": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00051-Fire-Cavern-Ifrit.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "炎之洞窟内与 Ifrit 交战的画面",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Balamb 海滩实机定位": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00036-Balamb-Beach.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb 世界地图上与草地区分的浅色沙滩",
+    "chapters": [
+      "beach"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "认怪 · Fastitocalon-F": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00037-Balamb-Beach-Fastitocalon-F.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb 海滩上的 Fastitocalon-F 战斗",
+    "chapters": [
+      "beach"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "初始 GF 装备菜单": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00031-Balamb-Garden-Junctioning-GF-Explanation.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "menu",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "初次装备 GF 的游戏 Junction 菜单教学",
+    "chapters": [
+      "mechanics",
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "GF 能力学习与 AP 菜单": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00057-Balamb-Garden-Guardian-Force-EXP-Guide.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/03-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "menu",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "GF 能力与 AP 教学画面",
+    "chapters": [
+      "beach",
+      "mechanics",
+      "training"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Triple Triad 对局画面": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00059-Triple-Triad-Match.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "游戏中的三乘三 Triple Triad 实际棋盘",
+    "chapters": [
+      "triple-triad",
+      "mechanics"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "MiniMog 跑步男孩": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00060-Balamb-Garden-Jogger-Triple-Triad.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/03-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "在 Balamb Garden 大厅向跑步男孩挑战",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "食堂 Trepie 对局位置": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00062-Balamb-Garden-Triple-Triad-Cafeteria.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/03-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb Garden 食堂的 Triple Triad 对手",
+    "chapters": [
+      "triple-triad",
+      "first-cards",
+      "second-cards",
+      "lion-heart"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Balamb 站卡片女王": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00169-Balamb-Queen-of-Cards.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb 火车站台阶旁穿红色上衣的卡片女王，屏幕显示是否要挑战她",
+    "chapters": [
+      "triple-triad",
+      "first-cards"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Dollet 登陆存档点": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00088-Dollet-Landing-Save-Point.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Dollet 登陆后的存档点",
+    "chapters": [
+      "dollet"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Dollet 桥": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00095-Dollet-Bridge.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Dollet 桥上等待推进的队伍",
+    "chapters": [
+      "dollet"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Dollet 电波塔入口": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00096-Dollet-Mountain-Hideout-Communication-Tower.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "从山道抵达 Dollet 电波塔外部",
+    "chapters": [
+      "radio-tower",
+      "dollet"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Biggs 与 Wedge 战斗": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00103-Dollet-Communication-Tower-Wedge-Biggs-Battle.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Biggs 与 Wedge 在电波塔顶与队伍交战",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "认怪 · Elvoret 登场": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00104-Dollet-Communication-Tower-Elvoret.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "电波塔顶的 Elvoret，抽取 Siren 的目标",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "X-ATM092 首次战斗": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00107-Dollet-X-ATM092-Boss-Battle.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "队伍与机械蜘蛛 X-ATM092 的战斗界面",
+    "chapters": [
+      "escape"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Zell 家的卡片对手": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00119-Balamb-Town-Zells-House-Ma-Triple-Triad.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "在 Zell 家与 Zell 的母亲挑战卡片",
+    "chapters": [
+      "diablos"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "训练中心入口内侧": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00146-Balamb-Garden-Training-Center.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb Garden 训练中心的实机画面",
+    "chapters": [
+      "diablos",
+      "training"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Granaldo 剧情战": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00149-Balamb-Garden-Training-Center-Granaldo.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "训练中心 Granaldo 剧情战及队伍战斗界面",
+    "chapters": [
+      "diablos"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Magical Lamp": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00155-Balamb-Garden-Received-Magical-Lamp.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item-scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Cid 给 Squall Magical Lamp 的游戏提示",
+    "chapters": [
+      "diablos"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Diablos 战斗": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00161-Guardian-Force-Diablos-Battle.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "使用 Magical Lamp 后与 Diablos 交战",
+    "chapters": [
+      "diablos"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "向 Cid 挑战 Seifer 卡": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00157-Balamb-Garden-Headmaster-Cid-Triple-Triad.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "在 Balamb Garden 校长办公室与 Cid 发起卡片对局",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "T-Rexaur 训练中心战斗": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00143-Balamb-Garden-Training-Center-T-Rexaur-Sleep.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "训练中心与 T-Rexaur 交战并使用 Sleep",
+    "chapters": [
+      "training"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "无名王之墓入口": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00343-Tomb-of-the-Unknown-King.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/11-Tomb-of-the-Unknown-King.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "无名王之墓的游戏场景入口",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Brothers 战斗": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00356-Tomb-of-the-Unknown-King-Sacred-Minotaur.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/11-Tomb-of-the-Unknown-King.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "无名王之墓中与 Sacred 和 Minotaur 合队交战",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Balamb 武器改造店": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00168-Balamb-Junk-Shop.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Balamb 镇的武器改造店",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "魔法融合菜单": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00043-Fire-Cavern-Junctioning-Magic-Guide.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "menu",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "游戏 Junction 菜单中将魔法融合到属性",
+    "chapters": [
+      "junction",
+      "mechanics"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "FFVIII Remastered 标题画面": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00002-Remastered-Title-Screen.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "scene",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Final Fantasy VIII Remastered 的标题界面",
+    "chapters": [
+      "steam",
+      "versions"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Lion Heart": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Weapons/FFVIII-Gunblade-Lionheart.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "weapon",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Lionheart 在 FFVIII 中的实际武器画面",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 740,
+    "height": 516
+  },
+  "对照 · Lionheart 武器图和材料表": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Weapons/FFVIII-Gunblade-Lionheart.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Weapons/Gunblades-Squall.html#Lionheart",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "weapon",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Lionheart 在 FFVIII 中的实际武器画面",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 740,
+    "height": 516
+  },
+  "Buel": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Buel.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Buel.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Buel 的 FFVIII 怪物图",
+    "chapters": [
+      "fire-cavern",
+      "beach"
+    ],
+    "width": 402,
+    "height": 416
+  },
+  "Bite Bug": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Bite-Bug.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Bite-Bug.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Bite Bug 的 FFVIII 怪物图",
+    "chapters": [
+      "fire-cavern",
+      "beach"
+    ],
+    "width": 327,
+    "height": 411
+  },
+  "Glacial Eye": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Glacial-Eye.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Glacial-Eye.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Glacial Eye 的 FFVIII 怪物图",
+    "chapters": [
+      "fire-cavern",
+      "beach"
+    ],
+    "width": 372,
+    "height": 415
+  },
+  "Grendel": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Grendel.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Grendel 的 FFVIII 怪物图",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 396,
+    "height": 415
+  },
+  "Fastitocalon-F": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "从海滩沙地钻出的 Fastitocalon-F 的 FFVIII 怪物立绘",
+    "chapters": [
+      "beach",
+      "training",
+      "lion-heart"
+    ],
+    "width": 331,
+    "height": 383
+  },
+  "Ifrit": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00051-Fire-Cavern-Ifrit.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "炎之洞窟内与 Ifrit 交战的画面",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Elvoret": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00104-Dollet-Communication-Tower-Elvoret.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "电波塔顶的 Elvoret，抽取 Siren 的目标",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "X-ATM092": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00107-Dollet-X-ATM092-Boss-Battle.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "队伍与机械蜘蛛 X-ATM092 的战斗界面",
+    "chapters": [
+      "escape"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Diablos": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00161-Guardian-Force-Diablos-Battle.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "使用 Magical Lamp 后与 Diablos 交战",
+    "chapters": [
+      "diablos"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "T-Rexaur": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00143-Balamb-Garden-Training-Center-T-Rexaur-Sleep.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "训练中心与 T-Rexaur 交战并使用 Sleep",
+    "chapters": [
+      "training"
+    ],
+    "width": 912,
+    "height": 640
+  },
+  "Grat": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Grat-200w.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Grat 的 FFVIII 怪物图",
+    "chapters": [
+      "training"
+    ],
+    "width": 368,
+    "height": 411
+  },
+  "Quezacotl GF": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Guardian-Force/Quezacotl.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "gf",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Quezacotl 的 FFVIII GF 图",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Shiva GF": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Guardian-Force/Shiva.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "gf",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Shiva 的 FFVIII GF 图",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Ifrit GF": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Guardian-Force/Ifrit.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "gf",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Ifrit 的 FFVIII GF 图",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Siren GF": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Achievements-Trophies/Siren.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "gf",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Siren 的 FFVIII GF 图",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 200,
+    "height": 200
+  },
+  "Diablos GF": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Achievements-Trophies/Diablos.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/05-Balamb-Garden.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "gf",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Diablos 的 FFVIII GF 图",
+    "chapters": [
+      "diablos"
+    ],
+    "width": 200,
+    "height": 200
+  },
+  "Brothers GF": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Achievements-Trophies/Brothers.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/11-Tomb-of-the-Unknown-King.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "gf",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Brothers 的 FFVIII GF 图",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 200,
+    "height": 200
+  },
+  "Abyss Worm 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Abyss-Worm.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Abyss-Worm",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Abyss Worm 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 223,
+    "height": 288
+  },
+  "Snow Lion 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Snow-Lion.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Snow-Lion",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Snow Lion 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 223,
+    "height": 284
+  },
+  "Blitz 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Blitz.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Blitz",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Blitz 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 219,
+    "height": 283
+  },
+  "Mesmerize 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Mesmerize.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Mesmerize",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Mesmerize 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 219,
+    "height": 284
+  },
+  "Elnoyle 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Elnoyle.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Elnoyle",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Elnoyle 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 223,
+    "height": 284
+  },
+  "Hexadragon 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Hexadragon.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Hexadragon",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Hexadragon 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 219,
+    "height": 283
+  },
+  "Imp 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Imp.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Imp",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Imp 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 223,
+    "height": 288
+  },
+  "Cockatrice 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Cockatrice.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Cockatrice",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Cockatrice 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 223,
+    "height": 284
+  },
+  "Tonberry 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Tonberry.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Tonberry",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Tonberry 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 219,
+    "height": 284
+  },
+  "Elastoid 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Elastoid.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Elastoid",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Elastoid 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 223,
+    "height": 288
+  },
+  "Ruby Dragon 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Ruby-Dragon.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Ruby-Dragon",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Ruby Dragon 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 220,
+    "height": 284
+  },
+  "Minotaur 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Minotaur.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Minotaur",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Minotaur 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 219,
+    "height": 284
+  },
+  "Ifrit 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Ifrit.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Ifrit",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Ifrit 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 223,
+    "height": 283
+  },
+  "MiniMog 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-MiniMog.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#MiniMog",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "MiniMog 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 223,
+    "height": 288
+  },
+  "Quistis 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Quistis.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Quistis",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Quistis 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 220,
+    "height": 284
+  },
+  "Elvoret 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Elvoret.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Elvoret",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Elvoret 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 223,
+    "height": 288
+  },
+  "Krysta 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Krysta.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Krysta",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Krysta 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 219,
+    "height": 288
+  },
+  "Zell 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Zell.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Zell",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Zell 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 220,
+    "height": 288
+  },
+  "Seifer 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Seifer.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Seifer",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Seifer 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 223,
+    "height": 284
+  },
+  "Diablos 卡片": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Triple-Triad-Card/FFVIII-Triple-Triad-Card-Diablos.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Triple-Triad/Full-Card-List.html#Diablos",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "card",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Diablos 的 FFVIII 实际 Triple Triad 卡面",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 219,
+    "height": 288
+  },
+  "Fish Fin": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Fish-Fin",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Fish Fin 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "beach"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Windmill": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Windmill",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Windmill 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "North Wind": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#North-Wind",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "North Wind 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Dynamo Stone": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Dynamo-Stone",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Dynamo Stone 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Red Fang": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Red-Fang",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Red Fang 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Wizard Stone": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Wizard-Stone",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Wizard Stone 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Cockatrice Pinion": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Cockatrice-Pinion",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Cockatrice Pinion 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Chef’s Knife": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Chefs-Knife",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Chef’s Knife 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Mesmerize Blade": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Mesmerize-Blade",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Mesmerize Blade 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Steel Pipe": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Steel Pipe 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Inferno Fang": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Inferno Fang 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "second-cards"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Energy Crystal": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Energy Crystal 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Dragon Fang": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Miscellaneous.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html#Dragon-Fang",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Dragon Fang 在图源资料中使用的 FFVIII 杂项道具图标",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  "Pulse Ammo": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-Ammo.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/Ammunition.html#Pulse-Ammo",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Pulse Ammo 使用的 FFVIII 弹药分类图标",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 94,
+    "height": 92
+  },
+  "Adamantine": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Icons/Item-GF.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Items/GF-Ability.html#Adamantine",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "item",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "Adamantine 使用的 FFVIII GF 能力道具分类图标",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 96,
+    "height": 98
+  },
+  "Garden 门卫 · 挑战卡片": {
+    "path": "https://images.steamusercontent.com/ugc/2513655779818298002/6E2646D04D41C2B837AE852AD7A77DB45DDFBC99/",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3298384589",
+    "credit": "Alex · Steam 社区",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII Remastered · 西语界面",
+    "alt": "西语版 FFVIII Remastered，Squall 在 Balamb Garden 门卫接待台前触发挑战卡片的对话",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 960,
+    "height": 540,
+    "mediaType": "image/png"
+  },
+  "Galbadia Garden 世界地图": {
+    "path": "https://images.steamusercontent.com/ugc/2513657048825123341/719C5F642FA5574AE39A7DB88528FC89B99E3712/",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3298384589",
+    "credit": "Alex · Steam 社区",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII Remastered · 西语界面",
+    "alt": "从世界地图接近红色的 Galbadia Garden，画面右下显示地图位置",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 960,
+    "height": 540,
+    "mediaType": "image/png"
+  },
+  "海滩结算 · 两条鱼共 6 AP": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/32-FFVIII_0773.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "Fastitocalon-F 两只交战后的 GF 结算提示，显示 GF received 6AP!",
+    "chapters": [
+      "beach"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Card 成功 · 得到 Fastitocalon-F 卡片": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/43-FFVIII_0796.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Balamb 海滩战斗中使用 Card 成功，游戏提示 Received [Fastitocalon-F Card]",
+    "chapters": [
+      "beach"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "GF 学习菜单 · 选择 Card Mod": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/38-FFVIII_0790.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "打开 Quezacotl 的 GF Learn 菜单并选中 Card Mod，右侧显示 0 / 80 AP",
+    "chapters": [
+      "beach"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "I Mag-RF · 3 个 Fish Fin 精制 60 Water": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/34-FFVIII_0777.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "I Mag-RF 精制确认框选择 3 个 Fish Fin，顶部显示每个可精制 20 Water，本批产出 60 Water",
+    "chapters": [
+      "beach"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Balamb 镇入口 · 加油站招牌": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2014/12-FFVIII_2536.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2014/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Balamb 镇口有黄色 Gas Station 招牌和黄色加油泵",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Card Mod · 查看卡片和产物": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/49-FFVIII_0815.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "Card Mod 卡片列表选中 Gesper，顶部显示 1 张可精制 1 个 Black Hole",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Junction · 把 100 Tornado 融合到 Str": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/54-FFVIII_0829.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "Squall 的 Junction 画面选择 100 Tornado，融合后 Str 栏显示 65",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Card Mod · 10 张 Elnoyle 换 1 个 Energy Crystal": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/4-FFVIII_20215.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "Card Mod 选中 Elnoyle，顶部显示 10 张可精制成 1 个 Energy Crystal",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Card Mod · 1 张 Minotaur 换 10 个 Adamantine": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/5-FFVIII_20216.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "Card Mod 选中 Minotaur，顶部显示 1 张可精制成 10 个 Adamantine",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Balamb 武器店 · Lion Heart 改造菜单": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/6-FFVIII_20218.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2099/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "Balamb Junk Shop 选中 Lion Heart，售价 2000 Gil，左侧显示需求 1 个 Adamantine、4 个 Dragon Fang 和 12 发 Pulse Ammo",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "海滩结算 · 本场获得 3 个 Fish Fin": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/31-FFVIII_0772.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "海滩战斗结算的 Item received 列出 Fish Fin，数量为 3",
+    "chapters": [
+      "beach"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Ifrit 学习菜单 · Ammo-RF 需要 30 AP": {
+    "path": "https://img.gamewith.jp/img/c3bb0ba1ddfda059711827473be4a9b1.jpg",
+    "source": "https://gamewith.jp/ff8/article/show/251746",
+    "credit": "GameWith",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 日语界面",
+    "alt": "日语 Ifrit GF 学习菜单选中弾薬精製，也就是 Ammo-RF，进度 0 / 30 AP",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 710,
+    "height": 497,
+    "mediaType": "image/jpeg"
+  },
+  "Grendel · 贴着树林左侧山壁找怪": {
+    "path": "https://img.gamewith.jp/img/774aae190ed9df6639a8c0532226f31e.jpg",
+    "source": "https://gamewith.jp/ff8/article/show/251746",
+    "credit": "GameWith",
+    "license": "© Square Enix · 原站截图",
+    "kind": "scene",
+    "version": "FFVIII · 日语界面",
+    "alt": "Grendel 出现区域的游戏世界地图，原图用红线标出树林左侧紧贴山壁的一带",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 710,
+    "height": 497,
+    "mediaType": "image/jpeg"
+  },
+  "Grendel 结算 · Dragon Fang 掉落": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2023/28-FFVIII_5056.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2023/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站截图",
+    "kind": "menu",
+    "version": "FFVIII · 英语界面",
+    "alt": "实机结算界面显示本场 Grendel 战斗获得 2 个 Dragon Fang",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Ammo-RF · 弹药精制": {
+    "path": "https://bimp.hdslb.com/videoshotpvhdboss/37026398373_vrimcb-0032.jpg",
+    "source": "https://www.bilibili.com/video/BV12MXMBeEf5/?t=18620",
+    "credit": "灰流晴 · 哔哩哔哩",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "menu",
+    "version": "FFVIII · 中文界面",
+    "alt": "中文实录中的能力菜单，顶部写着弹药精制，下面列出精制材料",
+    "chapters": [
+      "lion-heart"
+    ],
+    "width": 4800,
+    "height": 2700,
+    "mediaType": "image/jpeg",
+    "crop": {
+      "x": 2472,
+      "y": 14,
+      "width": 332,
+      "height": 249
+    }
+  },
+  "Garden 宿舍走廊 · Blitz 牌手": {
+    "path": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/26-FFVIII_0765.jpg",
+    "source": "https://lparchive.org/Final-Fantasy-VIII/Update%2006/",
+    "credit": "LP Archive · Cool Ghost",
+    "license": "© Square Enix · 原站实机画面",
+    "kind": "scene",
+    "version": "FFVIII · 英语界面",
+    "alt": "Squall 在 Garden 宿舍走廊挑战两位学生，游戏提示是否和她们打牌",
+    "chapters": [
+      "first-cards"
+    ],
+    "width": 640,
+    "height": 480,
+    "mediaType": "image/jpeg"
+  },
+  "Squall 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Squall.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Squall 角色立绘",
+    "chapters": [
+      "fire-cavern",
+      "radio-tower"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Quistis 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Quistis.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Quistis 角色立绘",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Selphie 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Selphie.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Selphie 角色立绘",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Zell 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Zell.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Zell 角色立绘",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Seifer 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Seifer.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Seifer 角色立绘",
+    "chapters": [
+      "routes"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Bomb": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Bomb.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Bomb.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的红色火球怪物 Bomb",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 415,
+    "height": 309
+  }
+}

@@ -1,17 +1,68 @@
-NPC：Balamb 镇入口女孩，学校门卫。配 NPC、Abyss Worm、Snow Lion、Blitz 卡图。计数器±，快速/极限目标，精制数量自动算。
+export const intro = '先在 Balamb 镇入口或 Garden 校门刷三种主力卡。每张牌都可以从收集追踪到实际精制。'
 
-| 卡 | 快速/极限张数 | 道具 | RF | 旧稿每张产量（待核对） |
-|---|---|---|---|---|
-| Abyss Worm | 5/15 | Windmill | T Mag-RF | Tornado 20 |
-| Snow Lion | 5/10 | North Wind | I Mag-RF | Blizzaga 20 |
-| Blitz | 5/10 | Dynamo Stone | T Mag-RF | Thundaga 20 |
-| Hexadragon | 可选 | Red Fang | F Mag-RF | Firaga 20 |
-| Imp | 可选/10 | Wizard Stone | 元素 RF | 高级元素5 |
-| Cockatrice | 可选/5 | Cockatrice Pinion | ST Mag-RF | Break 20 |
-| Tonberry | 可选/4 | Chef's Knife | L Mag-RF | Death 30 |
+## 找到牌手
 
-后两种待对应 GF/精制技能获得后处理。优先前三类；快速版 Tornado100、冰雷各100；极限版300/200/200。每角色每种最多100。
+### 在 Balamb 镇找对牌手
+
+<div className="figure-grid player-locations">
+  <section className="stack content-start" aria-labelledby="gas-station-player">
+    <h4 id="gas-station-player"><strong>镇口加油站刷主力卡</strong></h4>
+    <GameImage title="Balamb 镇入口 · 加油站招牌" />
+    <p>刚进镇就能看到黄色 <strong>Gas Station</strong> 招牌。到旁边的租车点前找女孩，用挑战卡片的按键开局。优先收集 <strong>Abyss Worm、Snow Lion、Blitz</strong>。</p>
+  </section>
+  <section className="stack content-start" aria-labelledby="station-queen">
+    <h4 id="station-queen"><strong>车站找卡片女王看交易规则</strong></h4>
+    <GameImage title="Balamb 站卡片女王" />
+    <p>穿红色上衣的 <strong>Queen of Cards</strong> 在火车站外的台阶旁。找她是为了查看和调整 <strong>Trade Rule</strong>。要刷上面三种卡，就从车站沿原路回到镇口的租车点。</p>
+    <p><a href="/guide/triple-triad">查看 All 交易规则的操作</a></p>
+  </section>
+</div>
+
+### 回 Garden 补卡
+
+如果镇口找不到女孩，可以回 Garden 校门接待台找门卫收集 **Abyss Worm**。门卫截图里的西语对话是在问「你想打牌吗？」选第一项确认。缺 **Blitz** 时，去宿舍走廊向图中的两位学生挑战。
+
+<div className="figure-grid">
+  <GameImage title="Garden 门卫 · 挑战卡片" />
+  <GameImage title="Garden 宿舍走廊 · Blitz 牌手" />
+</div>
+
+每次挑战前看好交易规则。想快一点出发，先把前三类各收五张；极限路线可为其他队员多备几套。
+
+<CardTargets ids="abyss-worm snow-lion blitz hexadragon imp cockatrice tonberry" />
+
+## 主力魔法的两步配方
+
+先打开主菜单的 **Ability → Card Mod**。移动到想消耗的卡，先看顶部提示里的比例和产物，再确认。下图以 **Gesper → Black Hole** 示范这个界面。做 Tornado 时，在同一个列表选 **Abyss Worm** 换 **Windmill**，再退出 Card Mod，进 **T Mag-RF** 选 Windmill。
+
+<GameImage title="Card Mod · 查看卡片和产物" />
+
+<RefinementFlow id="abyss-worm" />
+
+<RefinementFlow id="snow-lion" />
+
+<RefinementFlow id="blitz" />
+
+## 其他可选精制
+
+早期可收集后先保留，等对应 GF 能力学会再精制。Imp 做成 Wizard Stone 后可选多种元素魔法，以下展示 Thundaga 路线。
+
+<details className="quantity-details">
+<summary>Hexadragon、Imp、Cockatrice、Tonberry 的精制步骤</summary>
+
+<RefinementFlow id="hexadragon" />
+
+<RefinementFlow id="imp" />
+
+<RefinementFlow id="cockatrice" />
+
+<RefinementFlow id="tonberry" />
+</details>
+
+快速路线目标为 100 Tornado、100 Blizzaga、100 Thundaga；极限路线的队伍总量是 300／200／200。每角色每种最多 100。
 
 ### 按可用的融合槽分配
 
 先按单人 100 个的上限做出第一套，再决定是否扩展到其他角色。把最强的那套魔法留给当前阶段最重要的槽位，例如物理主攻的 Str 或抽魔法角色的 Mag。进入 Dollet 前存档并检查 Junction；临时队友离开后再检查一次。
+
+<GameImage title="Junction · 把 100 Tornado 融合到 Str" />
