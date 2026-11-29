@@ -5,10 +5,10 @@ import illustrations from './data/illustrations.json'
 
 type Illustration = {
   path: string
-  source: string
+  source?: string
   credit: string
   license: string
-  version: string
+  version?: string
   alt: string
   kind: string
   chapters: string[]
@@ -26,10 +26,10 @@ export function Thumbnail({ title, label = title, fallback = null }: {
   const [failedPath, setFailedPath] = useState<string>()
   const [open, setOpen] = useState(false)
   if (!image || failedPath === image.path) return fallback
-  const thumbnail = <img src={image.path} width={image.width} height={image.height} alt="" loading="lazy"
-    decoding="async" referrerPolicy="no-referrer" onError={() => setFailedPath(image.path)} />
-  if (image.kind === 'item-scene') return <>
-    <button className="thumbnail" data-kind={image.kind} type="button" aria-label={`放大道具截图 ${label}`}
+  const thumbnail = <GamePicture image={image} alt="" onError={() => setFailedPath(image.path)} />
+  if (image.kind === 'item-art' || image.kind === 'item-scene') return <>
+    <button className="thumbnail" data-kind={image.kind} type="button"
+      aria-label={`${image.kind === 'item-art' ? '放大原创道具示意图' : '放大道具截图'} ${label}`}
       aria-haspopup="dialog" onClick={() => setOpen(true)}>{thumbnail}</button>
     {open && createPortal(<IllustrationPreview title={label} image={image} close={() => setOpen(false)} />, document.body)}
   </>
@@ -52,10 +52,10 @@ export function Modal({ title, children, close }: { title: string; children: Rea
   </dialog>
 }
 
-function GamePicture({ image, eager, expanded, onError }: {
-  image: Illustration; eager?: boolean; expanded?: boolean; onError?: () => void
+function GamePicture({ image, alt = image.alt, eager, expanded, onError }: {
+  image: Illustration; alt?: string; eager?: boolean; expanded?: boolean; onError?: () => void
 }) {
-  const { path, alt, crop, width, height } = image
+  const { path, crop, width, height } = image
   const region = crop && width && height ? {
     width: `${width / crop.width * 100}%`,
     transform: `translate(${-crop.x / width * 100}%, ${-crop.y / height * 100}%)`,
@@ -70,8 +70,8 @@ function GamePicture({ image, eager, expanded, onError }: {
 function IllustrationPreview({ title, image, close }: { title: string; image: Illustration; close: () => void }) {
   return <Modal title={title} close={close}>
     <GamePicture image={image} expanded />
-    <p className="muted">{image.license} · {image.version}</p>
-    <a href={image.source} target="_blank" rel="noreferrer">查看原站资料</a>
+    <p className="muted">{[image.license, image.version].filter(Boolean).join(' · ')}</p>
+    {image.source && <a href={image.source} target="_blank" rel="noreferrer">查看原站资料</a>}
   </Modal>
 }
 
@@ -85,7 +85,9 @@ export function Figure({ title, eager = false, hideMissing = false }: { title: s
       <GamePicture image={image} eager={eager} onError={() => setFailed(true)} />
     </button> : <div className="image-fallback"><ImageOff size={19} aria-hidden="true" /><span>{title}</span><small>{image ? '在线图片暂不可用' : '暂无原图'}</small></div>}
     {open && image && <IllustrationPreview title={title} image={image} close={() => setOpen(false)} />}
-    {image && <figcaption><span>{title}</span><a href={image.source} target="_blank" rel="noreferrer" aria-label={`${title} · 图片来源 ${image.credit}`}>{image.credit}</a></figcaption>}
+    {image && <figcaption><span>{title}</span>{image.source
+      ? <a href={image.source} target="_blank" rel="noreferrer" aria-label={`${title} · 图片来源 ${image.credit}`}>{image.credit}</a>
+      : <span>{image.credit}</span>}</figcaption>}
   </figure>
 }
 
