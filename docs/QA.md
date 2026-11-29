@@ -1,0 +1,44 @@
+# FFVIII Guide V2 QA
+
+## 图文改版复测
+
+2026-11-28，生产构建通过，Vitest 3 项通过，Playwright 36 项通过（Chromium 18、WebKit 18）。两种浏览器均跑完七种屏幕尺寸和浅深两种主题。新用例验证 17 个就地勾选在各自章节各出现一次、进度条即时更新、刷新后保留。仍未做实体 iOS 或 Vercel Preview 验收。
+
+首轮截图显示提示卡的粗体正文被单独换行，个别窄屏表格拆断英文词。调整后重建并复跑双浏览器套件，检查了更新的图文版截图。
+
+- 学校与炎洞：[浅色](screenshots/walkthrough/light-fire-cavern.png) · [深色](screenshots/walkthrough/dark-fire-cavern.png)
+- 海滩：[浅色](screenshots/walkthrough/light-beach.png) · [深色](screenshots/walkthrough/dark-beach.png) · WebKit [浅色](screenshots/walkthrough/webkit-light-beach.png) / [深色](screenshots/walkthrough/webkit-dark-beach.png)
+- 电波塔：[浅色](screenshots/walkthrough/light-radio-tower.png) · [深色](screenshots/walkthrough/dark-radio-tower.png)
+- 狮子心：[浅色](screenshots/walkthrough/light-lion-heart.png) · [深色](screenshots/walkthrough/dark-lion-heart.png)
+
+## Initial V2 baseline
+
+
+Environment checked on 2026-11-28 with Node.js 24 and system Chromium 156.0.8078.79.
+
+| Check | Result |
+| --- | --- |
+| `npm run build` | Passed. TypeScript, Vite and the versioned offline cache manifest built successfully. |
+| `npm test` | 3 passed. Legacy migration and JSON validation, Elnoyle refinement batches. |
+| `FF8_CHROMIUM_PATH=/usr/bin/chromium npm run test:e2e -- --project=chromium` | 17 passed. Navigation and back, keyboard checkboxes, resume, explicit and live system themes, legacy migration, card and GF tracking, Lion Heart materials, junction stock cap, JSON and reset, offline reload, and 14 visual checks. |
+| WebKit Playwright smoke | Browser launch blocked. Both official download hosts returned proxy HTTP 403, so the WebKit executable was unavailable. No WebKit application assertions ran. |
+| Vercel Preview | Unverified. API connection denied by the environment proxy. |
+| Production | Existing project and domain preserved. No production deployment made. |
+
+## Visual review
+
+Chromium generated 90 screenshots in light and dark at 320×568, 375×812, 390×844, 430×932, 768×1024, 1024×768, and 1440×900. At 390×844 the run captured all 18 chapters, home, progress, and card catalog in both themes. Checks covered page-width overflow, 22 px checkbox width, vertical alignment, and failed requested images. Inspected chapter and overview contact sheets in both themes and desktop beach examples. The first pass showed tall, repetitive image placeholders and text crowded by collapsed paragraphs. The revision reduced placeholder height, separated prose and tables, improved mixed Chinese/English spacing, and passed the full rerun. The first offline reload also exposed a cache lookup mismatch involving Vite's `Vary: Origin` response. The rerun passed with canonical URL matching for the public precache.
+
+- Home at 390 px — [light](screenshots/390-light-home.png) / [dark](screenshots/390-dark-home.png)
+- Beach at 390 px — [light](screenshots/390-light-beach.png) / [dark](screenshots/390-dark-beach.png)
+- Beach at 1440 px — [light](screenshots/1440-light-beach.png) / [dark](screenshots/1440-dark-beach.png)
+- Chapters 1–9 — [light](screenshots/390-light-chapters-1-9.jpg) / [dark](screenshots/390-dark-chapters-1-9.jpg)
+- Chapters 10–18 — [light](screenshots/390-light-chapters-10-18.jpg) / [dark](screenshots/390-dark-chapters-10-18.jpg)
+- Home, progress and catalog — [light](screenshots/390-light-overview.jpg) / [dark](screenshots/390-dark-overview.jpg)
+
+## Open verification
+
+- Complete source verification and licensed online FFVIII imagery. See [asset and data status](ASSET-AND-DATA-STATUS.md).
+- Run the full WebKit suite and review its screenshots. The QA workflow installs both engines and uploads screenshots and failure traces.
+- Verify interactive touch behavior on physical iOS hardware and service-worker update across two published builds. Local Chromium verified offline reload and progress retention.
+- Confirm the intended Vercel project and test the deployment marked Preview before considering production promotion.

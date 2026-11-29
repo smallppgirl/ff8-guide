@@ -1,0 +1,92 @@
+[
+  {
+    "id": "versions",
+    "title": "最终目标与适用版本",
+    "number": 1
+  },
+  {
+    "id": "route",
+    "title": "总路线导图",
+    "number": 2
+  },
+  {
+    "id": "mechanics",
+    "title": "机制",
+    "number": 3
+  },
+  {
+    "id": "fire-cavern",
+    "title": "学校与炎洞",
+    "number": 4
+  },
+  {
+    "id": "beach",
+    "title": "海滩刷 AP",
+    "number": 5
+  },
+  {
+    "id": "triple-triad",
+    "title": "卡片队伍",
+    "number": 6
+  },
+  {
+    "id": "first-cards",
+    "title": "第一轮刷卡",
+    "number": 7
+  },
+  {
+    "id": "dollet",
+    "title": "Dollet实战考试",
+    "number": 8
+  },
+  {
+    "id": "radio-tower",
+    "title": "电波塔",
+    "number": 9
+  },
+  {
+    "id": "escape",
+    "title": "X-ATM092",
+    "number": 10
+  },
+  {
+    "id": "diablos",
+    "title": "毕业与Diablos",
+    "number": 11
+  },
+  {
+    "id": "second-cards",
+    "title": "第二轮卡片与Regen",
+    "number": 12
+  },
+  {
+    "id": "training",
+    "title": "最后刷AP",
+    "number": 13
+  },
+  {
+    "id": "lion-heart",
+    "title": "Disc1 Lion Heart",
+    "number": 14
+  },
+  {
+    "id": "junction",
+    "title": "融合速查",
+    "number": 15
+  },
+  {
+    "id": "steam",
+    "title": "Steam辅助功能",
+    "number": 16
+  },
+  {
+    "id": "summary",
+    "title": "总进度清单",
+    "number": 17
+  },
+  {
+    "id": "routes",
+    "title": "快速 vs 极限",
+    "number": 18
+  }
+]

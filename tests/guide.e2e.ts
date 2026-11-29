@@ -1,0 +1,162 @@
+import { test, expect, type Page } from '@playwright/test'
+import chapters from '../src/data/chapters.json' with { type: 'json' }
+
+async function theme(page: Page, value: 'light' | 'dark' | 'system') {
+  await page.getByRole('button', { name: '设置', exact: true }).click()
+  await page.getByLabel('主题').selectOption(value)
+  await page.getByRole('button', { name: '关闭', exact: true }).click()
+}
+
+test('persists tasks, resume, navigation, and explicit or system theme', async ({ page }) => {
+  await page.goto('/guide/beach')
+  const task = page.getByRole('checkbox').first()
+  await task.focus()
+  await page.keyboard.press('Space')
+  await expect(task).toBeChecked()
+  await page.reload()
+  await expect(task).toBeChecked()
+  await page.getByRole('link', { name: '首页', exact: true }).click()
+  await expect(page.getByRole('link', { name: '继续攻略' })).toHaveAttribute('href', '/guide/beach')
+  await page.getByRole('link', { name: '继续攻略' }).click()
+  await page.getByRole('navigation', { name: '相邻章节' }).getByRole('link', { name: '卡片队伍' }).click()
+  await expect(page).toHaveURL(/triple-triad/)
+  await expect(page.locator('.board > div')).toHaveCount(9)
+  await expect(page.locator('.board + figcaption')).toContainText('红牌')
+  await page.goBack()
+  await expect(task).toBeChecked()
+  await theme(page, 'dark')
+  await page.reload()
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await theme(page, 'system')
+  await page.emulateMedia({ colorScheme: 'light' })
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+})
+
+test('migrates legacy save and tracks cards, GF, weapon and magic', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (localStorage.getItem('ff8guide-v2')) return
+    localStorage.setItem('ff8guide-v1', JSON.stringify({ cards: { 0: 5, 4: 9 }, tasks: { 't3-5': true, 'g0-0': true }, mode: 'full' }))
+    localStorage.setItem('ff8-theme', 'dark')
+  })
+  await page.goto('/database/cards')
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  const elnoyle = page.locator('section').filter({ has: page.getByRole('button', { name: 'Elnoyle', exact: true }) })
+  await expect(elnoyle).toContainText('可精制 0 Pulse Ammo')
+  await page.getByRole('button', { name: '增加 Elnoyle' }).click()
+  await expect(elnoyle).toContainText('可精制 10 Pulse Ammo')
+  await expect(page.getByRole('button', { name: '减少 Blitz' })).toBeDisabled()
+  await page.getByLabel('路线').selectOption('fast')
+  await page.reload()
+  await expect(page.getByLabel('Abyss Worm 当前持有')).toHaveText('5 / 5')
+  await page.getByRole('button', { name: 'Elnoyle', exact: true }).click()
+  await expect(page.getByRole('dialog')).toContainText('Garden 食堂 Trepie')
+  await page.keyboard.press('Escape')
+  await page.goto('/guide/radio-tower')
+  await expect(page.getByRole('checkbox', { name: /Siren/ })).toBeChecked()
+  await page.goto('/database/gf')
+  await expect(page.getByRole('checkbox', { name: 'Card 40 AP', exact: true })).toBeChecked()
+  await page.goto('/database/weapons')
+  const amounts = [['Adamantine', '1'], ['Dragon Fang', '4'], ['Pulse Ammo', '12'], ['Gil', '2000']]
+  for (const [name, amount] of amounts) await page.getByRole('spinbutton', { name: new RegExp(name) }).fill(amount)
+  await expect(page.getByText('材料已集齐')).toBeVisible()
+  await page.goto('/database/magic')
+  await expect(page.getByLabel('基础加成')).toHaveText('+48 Str')
+  const slider = page.getByRole('slider')
+  await slider.focus()
+  await page.keyboard.press('End')
+  await page.keyboard.press('ArrowRight')
+  await expect(slider).toHaveValue('100')
+})
+
+test('exports, validates imports, confirms reset and reads saves offline', async ({ page, context }) => {
+  await page.goto('/guide/beach')
+  await page.getByRole('checkbox').first().check()
+  await page.evaluate(async () => { await navigator.serviceWorker.ready })
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true)
+  await context.setOffline(true)
+  await page.reload()
+  await expect(page.getByRole('checkbox').first()).toBeChecked()
+  await page.getByRole('button', { name: '设置', exact: true }).click()
+  const downloadEvent = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出 JSON' }).click()
+  const download = await downloadEvent
+  expect(download.suggestedFilename()).toBe('ff8-progress-v2.json')
+  const file = page.locator('input[type=file]')
+  await file.setInputFiles({ name: 'invalid.json', mimeType: 'application/json', buffer: Buffer.from('{}') })
+  await expect(page.getByRole('status')).toContainText('导入失败')
+  await page.getByRole('button', { name: '重置进度' }).click()
+  await page.getByRole('button', { name: '取消' }).click()
+  await page.getByRole('button', { name: '重置进度' }).click()
+  await page.getByRole('button', { name: '确认清除' }).click()
+  await expect(page.getByRole('status')).toContainText('已重置')
+  await page.getByRole('button', { name: '关闭' }).click()
+  await expect(page.getByRole('checkbox').first()).not.toBeChecked()
+  await page.getByRole('button', { name: '设置', exact: true }).click()
+  const path = await download.path()
+  expect(path).toBeTruthy()
+  await file.setInputFiles(path!)
+  await expect(page.getByRole('status')).toContainText('已导入')
+  await page.getByRole('button', { name: '关闭' }).click()
+  await expect(page.getByRole('checkbox').first()).toBeChecked()
+})
+
+test('integrates each chapter task once beside its walkthrough step', async ({ page }) => {
+  const chapters = [
+    { id: 'fire-cavern', count: 5, sources: 2 },
+    { id: 'beach', count: 4, sources: 1 },
+    { id: 'radio-tower', count: 2, sources: 1 },
+    { id: 'lion-heart', count: 6, sources: 1 },
+  ]
+
+  for (const { id, count, sources } of chapters) {
+    await page.goto(`/guide/${id}`)
+    const article = page.getByRole('article')
+    const tracker = article.getByRole('progressbar', { name: '本章任务完成进度' })
+    const tasks = article.getByRole('checkbox')
+    await expect(tasks).toHaveCount(count)
+    await expect(article.getByRole('link', { name: '看原站截图' })).toHaveCount(sources)
+    await expect(tracker).toHaveAttribute('max', String(count))
+    await tasks.first().check()
+    await expect(tracker).toHaveJSProperty('value', 1)
+    await page.reload()
+    await expect(tasks.first()).toBeChecked()
+    await expect(tracker).toHaveJSProperty('value', 1)
+  }
+})
+
+const viewports = [[320, 568], [375, 812], [390, 844], [430, 932], [768, 1024], [1024, 768], [1440, 900]]
+for (const [width, height] of viewports) {
+  for (const colorScheme of ['light', 'dark'] as const) {
+    test.describe(`${width} ${colorScheme}`, () => {
+      test.use({ viewport: { width, height }, colorScheme, hasTouch: width < 768 })
+      test('responsive screenshots and layout', async ({ page }, info) => {
+        const routes = [['home', '/'], ['beach', '/guide/beach'], ['progress', '/progress'], ['cards', '/database/cards']]
+        if (width === 390) routes.push(...chapters.filter(chapter => chapter.id !== 'beach').map(chapter => [chapter.id, `/guide/${chapter.id}`]))
+        for (const [name, route] of routes) {
+          await page.goto(route)
+          await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+          await expect(page.locator('html')).toHaveAttribute('data-theme', colorScheme)
+          await page.evaluate(() => document.fonts.ready.then(() => undefined))
+          const layout = await page.evaluate(() => {
+            const row = document.querySelector('.task-item')
+            const check = row?.querySelector('input')?.getBoundingClientRect()
+            const rect = row?.getBoundingClientRect()
+            return {
+              overflow: document.documentElement.scrollWidth - window.innerWidth,
+              checkWidth: check?.width ?? 22,
+              center: check && rect ? Math.abs(check.y + check.height / 2 - rect.y - rect.height / 2) : 0,
+              broken: [...document.images].filter(img => img.complete && !img.naturalWidth).length,
+            }
+          })
+          expect(layout.overflow, route).toBeLessThanOrEqual(0)
+          expect(layout.checkWidth, route).toBe(22)
+          expect(layout.center, route).toBeLessThan(2)
+          expect(layout.broken, route).toBe(0)
+          await page.screenshot({ path: info.outputPath(`${name}.png`), animations: 'disabled', fullPage: width === 390 })
+        }
+      })
+    })
+  }
+}

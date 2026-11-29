@@ -1,0 +1,39 @@
+# 图片和游戏数据核验
+
+## 在线图片
+
+按需求使用在线 FFVIII 图片。检索对象包括天幻网原攻略与 FFVIII 子站、A9VG、游民星空、Square Enix、Steam、Wikimedia Commons 和 Final Fantasy Wiki。本次执行中这些站点均在 HTTPS 代理连接阶段返回 403，图片条款和素材内容无法核对。仓库中尚无可用的已授权游戏图片。页面显示缺图提示，站点图标、版式和流程示意图为项目绘制。
+
+在 `src/data/illustrations.json` 中按页面上的图题记录素材。每项需要：
+
+| 字段 | 内容 |
+| --- | --- |
+| `path` | 站内优化后的图片路径，文件位于 `public/images/` |
+| `source` | 原图所在页面 |
+| `credit` | 作者或提供者 |
+| `license` | 已核验的授权条件 |
+| `version` | Steam 2013 或 2019 Remastered |
+
+图题也用作替代文本。页面支持点击放大和加载失败提示。优先补齐 Balamb Garden 首页、海滩位置、Fastitocalon-F、电波塔 Elvoret 和 Lion Heart，再按 ASSETS.md 扩充。禁止直接把许可不明确的同人站图或游戏素材提交至公开仓库。
+
+## 游戏数据
+
+| 项目 | 当前来源和处理 |
+| --- | --- |
+| 十八章与术语 | GUIDE_CONTENT.md 和旧版路线。正文中的待查项继续标明。 |
+| 进度迁移 | 逐项映射自 legacy/index.html，包括 41 项任务、GF 清单、五类卡片及两种路线。 |
+| Elnoyle | 一次精制需要至少 10 张，计算采用整批。 |
+| X-ATM092 | 首次遭遇安排逃跑，首次逃跑 AP 暂不计入路线。 |
+| Regen HP | 3000+ 仅是培养目标，角色基础属性和库存会影响实际结果。 |
+| 配方、AP、融合 | 原攻略与候选独立来源均无法访问。目录数据用于预览，尚需独立逐项核实。 |
+
+原攻略入口见 [天幻网](https://www.ffsky.com/article/bc0_a3532.aspx)。
+
+## 2026-11-28 图文路线复查
+
+已读取[原聊天《整理FF8开局攻略》](https://chatgpt.com/share/6b0af247-90e0-83ec-8544-37bbccca1593)中的实战指南。学校与炎洞、海滩、电波塔和狮子心采用该回答的阅读顺序：场景定位、实际操作、用途说明、就地记录进度。其余章节保留正文，清理了无素材的图片占位。
+
+- 教室电脑和海滩鱼的图来自 [Jegged · Balamb Garden](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html)，另核对了 [Ifrit](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/02-Fire-Cavern.html)、[Elvoret](https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/04-Dollet-Mission-SeeD-Exam.html#Elvoret)、[Lionheart](https://jegged.com/Games/Final-Fantasy-VIII/Weapons/Gunblades-Squall.html#Lionheart) 的图源。网页在相关步骤旁链接原站。Jegged 标注版权保留，且 [Square Enix 西方素材使用政策](https://square-enix-games.com/en_US/documents/materialusagepolicy)明确排除 FFVIII 所属系列。站内未转载或嵌入这些图。
+- 对照[天幻网](https://www.ffsky.com/article/bc0_a3532.aspx)、[Buel](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Buel.html)与 [Fastitocalon-F](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html)，将 40 AP 路线拆成 Ifrit 20 + Buel 2×1 + 海滩鱼 6×3。Shiva 的 Vit-J 为 50 AP，已修正资料库的初始技能误标。[Shiva 技能表](https://jegged.com/Games/Final-Fantasy-VIII/Guardian-Forces/Shiva.html)
+- 对照 [Lionheart 路线](https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html)及 [Grendel 掉落表](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html)，核对材料数量、精制批次、改造不要求持有杂志，以及龙牙需战后掉落。
+- 其他章节的游戏数据和可在站内展示的图片仍需核验。
