@@ -1,5 +1,16 @@
 # FFVIII Guide V2 QA
 
+## 数量清单与逐批精制复测
+
+2026-11-29，生产构建通过，Vitest 6 项通过，Playwright 38 项通过（Chromium 19、WebKit 19）。七种屏幕宽度均检查浅色和深色。验证了 AP 20／22 的只数与场数、撤销和刷新、旧版存档兼容、离线保存、9 张卡不能精制、有水晶时抵扣缺口，以及游戏内精制后跨页同步的库存。
+
+首轮两个浏览器均通过新数量流程。原有离线导入用例查询了全页状态提示，新增 AP 状态使选择器变得不唯一，已限定到设置对话框并复跑完整套件。查看了最终的手机浅深截图和 WebKit 数量清单。实体 iOS、站内实机图片及登录后的 Vercel 验收仍待确认。
+
+- 海滩 AP 和 Water 流程：[Chromium 浅色](screenshots/quantities/chromium-light-beach.png) · [WebKit 深色](screenshots/quantities/webkit-dark-beach.png)
+- 第一轮刷卡：[浅色](screenshots/quantities/chromium-light-first-cards.png) · [深色](screenshots/quantities/chromium-dark-first-cards.png)
+- 狮子心材料和弹药：[WebKit 浅色](screenshots/quantities/webkit-light-lion-heart.png) · [Chromium 深色](screenshots/quantities/chromium-dark-lion-heart.png)
+
+
 ## 图文改版复测
 
 2026-11-28，生产构建通过，Vitest 3 项通过，Playwright 36 项通过（Chromium 18、WebKit 18）。两种浏览器均跑完七种屏幕尺寸和浅深两种主题。新用例验证 17 个就地勾选在各自章节各出现一次、进度条即时更新、刷新后保留。仍未做实体 iOS 或 Vercel Preview 验收。

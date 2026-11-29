@@ -37,3 +37,10 @@
 - 对照[天幻网](https://www.ffsky.com/article/bc0_a3532.aspx)、[Buel](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Buel.html)与 [Fastitocalon-F](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html)，将 40 AP 路线拆成 Ifrit 20 + Buel 2×1 + 海滩鱼 6×3。Shiva 的 Vit-J 为 50 AP，已修正资料库的初始技能误标。[Shiva 技能表](https://jegged.com/Games/Final-Fantasy-VIII/Guardian-Forces/Shiva.html)
 - 对照 [Lionheart 路线](https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html)及 [Grendel 掉落表](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html)，核对材料数量、精制批次、改造不要求持有杂志，以及龙牙需战后掉落。
 - 其他章节的游戏数据和可在站内展示的图片仍需核验。
+
+## 2026-11-29 数量清单与精制
+
+- 按 [天幻网开局路线](https://www.ffsky.com/article/bc0_a3532.aspx) 和 Jegged 怪物表核对 [Buel](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Buel.html)、[Fastitocalon-F](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html)、[Grat](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grat.html)、[T-Rexaur](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/T-Rexaur.html) 的单只 AP。双鱼按 2 × 3 AP 显示，场数按该编成单独估算。
+- 对照 [道具精制表](https://jegged.com/Games/Final-Fantasy-VIII/Items/Miscellaneous.html) 核对 Fish Fin、Windmill、North Wind、Dynamo Stone、Mesmerize Blade 等中间产物。Red Fang 的来源修正为 1 张 Hexadragon；Wizard Stone 产出写明具体魔法，Thundaga 路线每个 5 发。
+- 对照 [狮子心](https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Best-Weapons.html) 核对 Elnoyle → Energy Crystal → Pulse Ammo 的 10:1 和 1:10。对照 [Grendel 掉落表](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Grendel.html) 补充 Lv 1–19 龙牙与 Dragon Fin 二选一，清单按实得龙牙计数。
+- 现阶段站内图包括新绘的海滩定位示意和 Lucide 符号。Lucide 符号用于道具和卡片的缩略位置，代表分类与含义，不计入实机素材覆盖率。已有图源、尚待素材和核对方式见[素材覆盖表](WALKTHROUGH-ASSETS.md)。

@@ -4,6 +4,7 @@ import illustrations from './data/illustrations.json'
 
 type Illustration = { path: string; source: string; credit: string; license: string; version: string }
 const imageCatalog: Record<string, Illustration> = illustrations
+export const illustrationFor = (title: string) => imageCatalog[title]
 
 export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null)
@@ -15,7 +16,7 @@ export function Modal({ title, children, close }: { title: string; children: Rea
 }
 
 export function Figure({ title, eager = false, hideMissing = false }: { title: string; eager?: boolean; hideMissing?: boolean }) {
-  const image = imageCatalog[title]
+  const image = illustrationFor(title)
   const src = image?.path
   const [failed, setFailed] = useState(false)
   const [open, setOpen] = useState(false)

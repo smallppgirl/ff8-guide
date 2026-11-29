@@ -1,12 +1,7 @@
 export const intro = '狮子心是 Disc 1 的后续目标。第一轮逛 Garden 时就能开始攒牌，等三种材料都齐了再一次改造。'
 export const inlineTasks = true
 
-| 材料 | 要带多少 | 可以从哪里来 |
-| --- | --- | --- |
-| Adamantine | 1 | 把 Brothers 奖励的 Minotaur 卡精制成 10 个 |
-| Dragon Fang | 4 | 低等级 Grendel 战斗掉落 |
-| Pulse Ammo | 12 | 2 个 Energy Crystal 精制为 20 发 |
-| Gil | 2000 | 武器店改造费 |
+<MaterialChecklist />
 
 <ToolLink to="/database/weapons">打开材料追踪</ToolLink>
 
@@ -14,19 +9,21 @@ export const inlineTasks = true
 
 在 Balamb Garden 食堂找后排 **Trepie** 对局，目标是 20 张 **Elnoyle**。每 10 张才能做 1 个 Energy Crystal；只有八九张时精制结果还是零。把 **Ifrit** 培养到 Lv 10 并学会 **Ammo-RF** 后，再转换水晶。20 发只需要交 12 发。
 
-<RouteDiagram title="弹药精制走向" stops={['20 Elnoyle', 'Card Mod → 2 Energy Crystal', 'Ammo-RF → 20 Pulse Ammo']} />
+<RefinementFlow id="elnoyle" target={12} />
 
 <StepChecks ids="refine-crystals refine-pulse-ammo" />
 
 ## 2. 到 Galbadia Garden 附近找 Grendel
 
-等剧情开放 Galbadia Garden 一带，在附近树林找 **Grendel**。低等级组的掉落表含 **Dragon Fang**；击败它再看战后结算。用 **Mug** 拿到的是偷窃栏的东西，而这一条路线需要战后掉落。刷到 4 个即可离开。
+等剧情开放 Galbadia Garden 一带，在附近树林找 **Grendel**。Lv 1–19 的通常掉落可能是 **Dragon Fang ×1** 或 **Dragon Fin ×1**。如果每次拿到 1 个龙牙，就需要 4 次成功掉落，实际场数会更多。用 **Mug** 拿到的是偷窃栏的 Dragon Fin，龙牙要看击败后的结算。清单里只记录实际拿到的龙牙。
 
 <StepChecks ids="collect-fangs" />
 
 ## 3. 走一趟无名王之墓
 
 进入无名王之墓，完成 **Brothers** 的战斗后领取 **Minotaur** 卡，准备好才用 **Card Mod** 换 Adamantine。进精制菜单前先存档，确认愿意交掉这张稀有卡。
+
+<RefinementFlow id="minotaur" target={1} />
 
 <StepChecks ids="obtain-minotaur refine-adamantine" />
 

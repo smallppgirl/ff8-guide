@@ -1,16 +1,34 @@
-NPC：Balamb 镇入口女孩，学校门卫。配 NPC、Abyss Worm、Snow Lion、Blitz 卡图。计数器±，快速/极限目标，精制数量自动算。
+export const intro = '先在 Balamb 镇入口或 Garden 校门刷三种主力卡。每张牌都可以从收集追踪到实际精制。'
 
-| 卡 | 快速/极限张数 | 道具 | RF | 旧稿每张产量（待核对） |
-|---|---|---|---|---|
-| Abyss Worm | 5/15 | Windmill | T Mag-RF | Tornado 20 |
-| Snow Lion | 5/10 | North Wind | I Mag-RF | Blizzaga 20 |
-| Blitz | 5/10 | Dynamo Stone | T Mag-RF | Thundaga 20 |
-| Hexadragon | 可选 | Red Fang | F Mag-RF | Firaga 20 |
-| Imp | 可选/10 | Wizard Stone | 元素 RF | 高级元素5 |
-| Cockatrice | 可选/5 | Cockatrice Pinion | ST Mag-RF | Break 20 |
-| Tonberry | 可选/4 | Chef's Knife | L Mag-RF | Death 30 |
+在 Balamb 镇找入口女孩，或在 Garden 校门找门卫对局。每次挑战都先看好交易规则。想快一点出发，先把前三类各收五张；极限路线可为其他队员多备几套。
 
-后两种待对应 GF/精制技能获得后处理。优先前三类；快速版 Tornado100、冰雷各100；极限版300/200/200。每角色每种最多100。
+<CardTargets ids="abyss-worm snow-lion blitz hexadragon imp cockatrice tonberry" />
+
+## 主力魔法的两步配方
+
+<RefinementFlow id="abyss-worm" />
+
+<RefinementFlow id="snow-lion" />
+
+<RefinementFlow id="blitz" />
+
+## 其他可选精制
+
+早期可收集后先保留，等对应 GF 能力学会再精制。Imp 做成 Wizard Stone 后可选多种元素魔法，以下展示 Thundaga 路线。
+
+<details className="quantity-details">
+<summary>Hexadragon、Imp、Cockatrice、Tonberry 的精制步骤</summary>
+
+<RefinementFlow id="hexadragon" />
+
+<RefinementFlow id="imp" />
+
+<RefinementFlow id="cockatrice" />
+
+<RefinementFlow id="tonberry" />
+</details>
+
+快速路线目标为 100 Tornado、100 Blizzaga、100 Thundaga；极限路线的队伍总量是 300／200／200。每角色每种最多 100。
 
 ### 按可用的融合槽分配
 
