@@ -3,16 +3,13 @@ import { ArrowDown } from 'lucide-react'
 import { cards, collectionCards, collectionGoals, gfs, materials, positiveCount } from './data/catalog'
 import { apRemaining, encounters, encountersNeeded, material, onHand, recipePlan, recipes, recordBatch, type EncounterId, type StockItem } from './data/quantities'
 import { useProgress } from './store'
-import { Meter, illustrationFor } from './ui'
+import { Meter, Thumbnail } from './ui'
 
-export function StockIcon({ item }: { item: StockItem }) {
-  const image = illustrationFor(item.kind === 'cards' ? `${item.name} 卡片` : item.name)
-  const [failed, setFailed] = useState(false)
-  if (!image || failed) return <span className="stock-icon stock-image-missing" aria-hidden="true">—</span>
-  return <a className={`stock-icon stock-${item.kind}`} href={image.source} target="_blank" rel="noreferrer"
-    aria-label={`${item.name} · ${image.kind === 'item' ? '同类道具图标' : '实图'}来源 ${image.credit}`}>
-    <img src={image.path} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
-  </a>
+function StockIcon({ item }: { item: StockItem }) {
+  const title = item.kind === 'cards' ? `${item.name} 卡片` : item.name
+  return <span className="stock-thumbnail">
+    <Thumbnail title={title} label={item.name} fallback={<span aria-hidden="true">—</span>} />
+  </span>
 }
 
 export function QuantityInput({ label, value, max = Number.MAX_SAFE_INTEGER, change }: {
@@ -74,7 +71,10 @@ export function SkillPlan({ gfId, skill, area = 'beach', compact = false }: {
         const encounter = encounters[id]
         const unit = id === 'fishPair' ? '场' : '只'
         return <li key={id}>
-          <div><strong>{encounter.name}</strong><small>{encounter.location} · {encounter.ap} AP / {unit}</small></div>
+          <div className="encounter-name">
+            <Thumbnail title={encounter.image} label={encounter.name} />
+            <div><strong>{encounter.name}</strong><small>{encounter.location} <span className="encounter-reward">· {encounter.ap} AP / {unit}</span></small></div>
+          </div>
           <span>再打 {encountersNeeded(remaining, encounter.ap)} {unit}</span>
           <button type="button" onClick={() => add(encounter.ap)} aria-label={`记录 ${encounter.name} +${encounter.ap} AP`}>+{encounter.ap} AP</button>
         </li>

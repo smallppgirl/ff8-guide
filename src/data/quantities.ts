@@ -58,11 +58,11 @@ export function recordBatch(stock: Stock, { input, output }: RecipeStep): Stock 
 }
 
 export const encounters = {
-  buel: { name: 'Buel', ap: 1, location: 'Fire Cavern 炎洞' },
-  fish: { name: 'Fastitocalon-F', ap: 3, location: 'Balamb 海滩' },
-  fishPair: { name: 'Fastitocalon-F ×2', ap: 6, location: 'Balamb 海滩 · 双鱼编成' },
-  grat: { name: 'Grat', ap: 2, location: 'Balamb Garden 训练中心' },
-  rex: { name: 'T-Rexaur', ap: 10, location: 'Balamb Garden 训练中心' },
+  buel: { name: 'Buel', image: 'Buel', ap: 1, location: 'Fire Cavern 炎洞' },
+  fish: { name: 'Fastitocalon-F', image: 'Fastitocalon-F', ap: 3, location: 'Balamb 海滩' },
+  fishPair: { name: 'Fastitocalon-F ×2', image: 'Fastitocalon-F', ap: 6, location: 'Balamb 海滩 · 双鱼编成' },
+  grat: { name: 'Grat', image: 'Grat', ap: 2, location: 'Balamb Garden 训练中心' },
+  rex: { name: 'T-Rexaur', image: 'T-Rexaur', ap: 10, location: 'Balamb Garden 训练中心' },
 } as const
 export type EncounterId = keyof typeof encounters
 

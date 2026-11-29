@@ -4,7 +4,7 @@
 
 ## 已接入
 
-[src/data/illustrations.json](../src/data/illustrations.json) 注册了 103 个使用条目，对应 84 个不同的 HTTPS 图片文件。66 个 WebP、2 个 PNG 和 16 个 JPEG 已逐个核对 HTTP 状态和格式。每个条目记录替代文字、尺寸、版权提示、来源页与关联章节。明确写着 Remastered 的画面标明了版本。图片附有来源，场景、菜单、卡面、GF 和武器支持点击放大。
+[src/data/illustrations.json](../src/data/illustrations.json) 注册了 109 个使用条目，对应 91 个不同的 HTTPS 图片文件。73 个 WebP、2 个 PNG 和 16 个 JPEG 已逐个核对 HTTP 状态和格式。每个条目记录替代文字、尺寸、版权提示、来源页与关联章节。明确写着 Remastered 的画面标明了版本。图片附有来源，场景、菜单、卡面、GF 和武器支持点击放大。
 
 | 位置 | 页面内实际显示 | 原站出处 |
 | --- | --- | --- |
@@ -19,6 +19,10 @@
 ## 道具图如何对应
 
 Fish Fin、Windmill、Energy Crystal 等来源页共用游戏里的杂项图标。Pulse Ammo 是弹药图标，Adamantine 是 GF 道具图标。清单和精制节点的图标出处标有「同类道具图标」。Fish Fin、Dragon Fang 和 Magical Lamp 有单独的获得画面。Gil 作为货币用名称显示，部分魔法也以名称和数量展示。
+
+## 表格与清单缩略图
+
+炎洞和电波塔装备表显示角色与 GF，海滩计划显示 GF，Triple Triad 表显示实际卡面和对应的怪物。快速／极限对照也展示 Seifer、X-ATM092 和 Elnoyle。怪物 AP 列表、卡片收集、物品和精制流程使用同一种比例规则。图片按原尺寸约束最大宽高，卡面保留竖长方形，链接指向来源，图片读取失败时继续显示名称和数值。 [角色立绘](https://jegged.com/Games/Final-Fantasy-VIII/Characters/) · [Fastitocalon-F](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html) · [Bomb](https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Bomb.html)
 
 ## 本轮继续补图
 

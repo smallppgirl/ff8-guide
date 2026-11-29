@@ -535,18 +535,20 @@
     "height": 415
   },
   "Fastitocalon-F": {
-    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00037-Balamb-Beach-Fastitocalon-F.webp",
-    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Walkthrough/Disc-1/01-Balamb-Garden.html",
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Fastitocalon-F.html",
     "credit": "Jegged",
     "license": "© Square Enix · 原站图片",
     "kind": "monster",
     "version": "FFVIII（来源未逐图标注版本）",
-    "alt": "Balamb 海滩上的 Fastitocalon-F 战斗",
+    "alt": "从海滩沙地钻出的 Fastitocalon-F 的 FFVIII 怪物立绘",
     "chapters": [
-      "beach"
+      "beach",
+      "training",
+      "lion-heart"
     ],
-    "width": 912,
-    "height": 640
+    "width": 331,
+    "height": 383
   },
   "Ifrit": {
     "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Walkthrough/FFVIII-00051-Fire-Cavern-Ifrit.webp",
@@ -1481,5 +1483,90 @@
     "width": 640,
     "height": 480,
     "mediaType": "image/jpeg"
+  },
+  "Squall 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Squall.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Squall 角色立绘",
+    "chapters": [
+      "fire-cavern",
+      "radio-tower"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Quistis 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Quistis.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Quistis 角色立绘",
+    "chapters": [
+      "fire-cavern"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Selphie 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Selphie.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Selphie 角色立绘",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Zell 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Zell.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Zell 角色立绘",
+    "chapters": [
+      "radio-tower"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Seifer 角色": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Characters/Seifer.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Characters/",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "character",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的 Seifer 角色立绘",
+    "chapters": [
+      "routes"
+    ],
+    "width": 256,
+    "height": 384
+  },
+  "Bomb": {
+    "path": "https://jegged.com/img/Games/Final-Fantasy-VIII/Bestiary/Bomb.webp",
+    "source": "https://jegged.com/Games/Final-Fantasy-VIII/Bestiary/Bomb.html",
+    "credit": "Jegged",
+    "license": "© Square Enix · 原站图片",
+    "kind": "monster",
+    "version": "FFVIII（来源未逐图标注版本）",
+    "alt": "FFVIII 的红色火球怪物 Bomb",
+    "chapters": [
+      "triple-triad"
+    ],
+    "width": 415,
+    "height": 309
   }
 }

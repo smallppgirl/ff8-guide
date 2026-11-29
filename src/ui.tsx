@@ -18,6 +18,23 @@ type Illustration = {
 const imageCatalog: Record<string, Illustration> = illustrations
 export const illustrationFor = (title: string) => imageCatalog[title]
 
+export function Thumbnail({ title, label = title, fallback = null }: {
+  title: string; label?: string; fallback?: ReactNode
+}) {
+  const image = illustrationFor(title)
+  const [failedPath, setFailedPath] = useState<string>()
+  if (!image || failedPath === image.path) return fallback
+  return <a className="thumbnail" data-kind={image.kind} href={image.source} target="_blank" rel="noreferrer"
+    aria-label={`${label} · ${image.kind === 'item' ? '同类道具图标' : '实图'}来源 ${image.credit}`}>
+    <img src={image.path} width={image.width} height={image.height} alt="" loading="lazy"
+      decoding="async" referrerPolicy="no-referrer" onError={() => setFailedPath(image.path)} />
+  </a>
+}
+
+export function IllustratedLabel({ name, image = name }: { name: string; image?: string }) {
+  return <span className="illustrated-label"><Thumbnail title={image} label={name} /><span>{name}</span></span>
+}
+
 export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null)
   useEffect(() => { dialog.current?.showModal() }, [])

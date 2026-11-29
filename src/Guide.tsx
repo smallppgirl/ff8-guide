@@ -2,7 +2,7 @@ import { useEffect, type ReactNode } from 'react'
 import type { MDXProps } from 'mdx/types'
 import { ArrowLeft, ArrowRight, BookOpen, Compass, Heart, Shield, Sparkles } from 'lucide-react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { Check, Figure, Flow, Meter } from './ui'
+import { Check, Figure, Flow, IllustratedLabel, Meter } from './ui'
 import { useProgress } from './store'
 import { BeachMap, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink } from './Walkthrough'
 import { CardTargets, CollectionChecklist, MaterialChecklist, RefinementFlow, SkillPlan, TrainingPlan } from './QuantityTools'
@@ -15,7 +15,7 @@ const content = import.meta.glob<{
   intro?: string
 }>('./content/chapters/*.mdx', { eager: true })
 const components: MDXProps['components'] = {
-  BeachMap, GameImage: Figure, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink,
+  BeachMap, GameImage: Figure, IllustratedLabel, RouteDiagram, SourceImage, StepChecks, Tip, ToolLink,
   CardTargets, CollectionChecklist, MaterialChecklist, RefinementFlow, SkillPlan, TrainingPlan,
   table: ({ children }: { children?: ReactNode }) => <div className="table-scroll" tabIndex={0} role="region" aria-label="攻略参考表"><table>{children}</table></div>,
 }

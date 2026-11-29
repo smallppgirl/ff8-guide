@@ -4,23 +4,21 @@ import illustrations from '../src/data/illustrations.json' with { type: 'json' }
 import { createHash } from 'node:crypto'
 import { join } from 'node:path'
 
-const imageTypes = new Map(Object.values(illustrations).map(image => [
-  image.path,
-  'mediaType' in image ? image.mediaType : 'image/webp',
-]))
-const imageRoute = (url: URL) => imageTypes.has(url.href)
+const imageSources = new Map(Object.values(illustrations).map(image => [image.path, image]))
+const imageRoute = (url: URL) => imageSources.has(url.href)
 const imageCache = process.env.FF8_TEST_IMAGE_CACHE
-const imageFixture = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="20"><rect width="32" height="20" fill="#385d68"/></svg>'
 
 test.beforeEach(async ({ page }) => {
   await page.route(imageRoute, route => {
+    const url = route.request().url()
+    const asset = imageSources.get(url)!
     if (imageCache) {
-      const url = route.request().url()
-      const contentType = imageTypes.get(url) ?? 'image/webp'
+      const contentType = 'mediaType' in asset ? asset.mediaType : 'image/webp'
       const key = createHash('sha256').update(url).digest('hex')
       const extension = contentType.split('/')[1]
       return route.fulfill({ path: join(imageCache, `${key}.${extension}`), contentType })
     }
+    const imageFixture = `<svg xmlns="http://www.w3.org/2000/svg" width="${asset.width}" height="${asset.height}"><rect width="100%" height="100%" fill="#385d68"/></svg>`
     return route.fulfill({ contentType: 'image/svg+xml', body: imageFixture })
   })
 })
@@ -299,6 +297,51 @@ test('displays original image references, zooms cards and preserves text if an i
   await expect(page).toHaveURL(/\/guide\/triple-triad$/)
   await page.getByRole('link', { name: '查看两处实机位置' }).click()
   await expect(page).toHaveURL(/\/guide\/first-cards$/)
+})
+
+test('shows illustrated reference rows and preserves original thumbnail ratios on small phones', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 })
+  const cases = [
+    { path: '/guide/fire-cavern', selector: 'table .thumbnail img', count: 5 },
+    { path: '/guide/triple-triad', selector: 'table .thumbnail img', count: 8 },
+    { path: '/guide/radio-tower', selector: 'table .thumbnail img', count: 6 },
+    { path: '/guide/beach', selector: 'table .thumbnail img', count: 3 },
+    { path: '/guide/beach', selector: '.encounter-list .thumbnail img', count: 4 },
+    { path: '/guide/routes', selector: 'table .thumbnail img', count: 3 },
+    { path: '/guide/diablos', selector: 'table .thumbnail img', count: 1 },
+    { path: '/guide/first-cards', selector: '.stock-row .thumbnail[data-kind="card"] img', count: 7 },
+    { path: '/guide/first-cards', selector: '.prose > .quantity-panel .recipe-line .thumbnail[data-kind="card"] img', count: 3 },
+    { path: '/database/weapons', selector: '.stock-row .thumbnail img', count: 3 },
+    { path: '/database/cards', selector: '.catalog-card .image-button img', count: 20 },
+  ]
+  for (const { path, selector, count } of cases) {
+    if (new URL(page.url(), 'http://127.0.0.1').pathname !== path) await page.goto(path)
+    const images = page.locator(selector)
+    await expect(images, path).toHaveCount(count)
+    await images.evaluateAll(elements => {
+      for (const img of elements) (img as HTMLImageElement).loading = 'eager'
+    })
+    await expect.poll(() => images.evaluateAll(elements => elements.every(element => {
+      const img = element as HTMLImageElement
+      const { width, height } = img.getBoundingClientRect()
+      return img.naturalWidth > 0 && height > 0 &&
+        Math.abs(width / height - img.naturalWidth / img.naturalHeight) < .03
+    })), path).toBe(true)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(320)
+  }
+
+  await page.goto('/guide/triple-triad')
+  const card = page.getByRole('table').getByRole('link', { name: /Ifrit · 实图来源/ })
+  const image = card.locator('img')
+  await image.scrollIntoViewIfNeeded()
+  const box = await image.boundingBox()
+  expect(box!.height).toBeGreaterThan(box!.width)
+  await image.evaluate(img => {
+    img.loading = 'eager'
+    img.src = 'data:image/webp;base64,AAAA'
+  })
+  await expect(card).toBeHidden()
+  await expect(page.getByRole('cell', { name: 'Ifrit', exact: true })).toBeVisible()
 })
 
 const viewports = [[320, 568], [375, 812], [390, 844], [430, 932], [768, 1024], [1024, 768], [1440, 900]]
